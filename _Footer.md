@@ -1,3 +1,3 @@
 # no merci
-* je mange une pomme *
+*je mange une pomme*
 *como una manzana*

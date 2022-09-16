@@ -1,5 +1,7 @@
-# Trees 
-# Bushes
-# Grass
-# Flowers
-# Cactus
+# outside communication
+# inside communication
+## Trees 
+## Bushes
+## Grass
+## Flowers
+## Cactus

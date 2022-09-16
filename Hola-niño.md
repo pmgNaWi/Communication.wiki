@@ -8,3 +8,10 @@ _Okay yay_
 _Auf Wiederklatsch_
 
 _Tschüssi Kowski_
+
+_Ciao Kakao_
+
+_Tschüsli Müsli_
+
+_San Frantschüsco_
+

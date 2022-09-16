@@ -10,5 +10,3 @@
 ***
 
 ***
-
-Mach den footer aus. Mach halt nen wiki

@@ -1,9 +1,5 @@
-*ich kann auch kursiv schreiben :)*
+# introduction
 
-_vllt kann ich auch fett schreiben?_ nee unterstrich macht auch _kursiv_
+in this wiki we will talk about amplification as a part of scientific communication.
 
-**ahhh jz weiß ich was fett ist**
-
-# schluss mit Lustig
-
-hier gehts jetzt los mit qualitativ **hochwertigem** Kontent
+by the way, on 27th to 31st of october is Kirmes in Oberellen :)

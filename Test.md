@@ -4,5 +4,4 @@ ich mag _Zuege_
 
 ## Zwischenueberschrift
 
-und [https://de.wikipedia.org/wiki/Fahrstuhl ](Fahrstuehle)
-
+und [Fahrstuehle](https://de.wikipedia.org/wiki/Fahrstuhl)

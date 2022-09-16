@@ -5,4 +5,4 @@ Heute haben wir NaVi ohne Vin
 Denn Vin kommt erst in einer Stunde 
 ### Finale  
 Aber Freistunden nimmt man ja immer mit 
-**Huh**
+**In der Zwischenzeit probieren wir essen zu finden**

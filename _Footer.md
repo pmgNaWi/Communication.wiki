@@ -4,10 +4,12 @@ Finger weg von fremden Seiten!
 
 ***
 
-# Kirmes Ronshausen 15. - 19.09.2022
+# Dankmarshausen 23.-25.09.2022
 
-**!!! Heute Disco !!!**
+# Marksuhl irgendwann im Oktober oder am ersten Novemberwochenende
+
 
 # Kirmes Oberellen 27. - 31.10.2022
 
 **Pflichtveranstaltung**
+

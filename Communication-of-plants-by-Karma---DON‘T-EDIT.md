@@ -1,17 +1,14 @@
-# outside communication
-  **BTW animals and plants**
 
-  **Innerhalb einer Art**
+ # BTW animals and plants- Maria?
 
-  **BTW different sorts**
-# inside communication
+ # Innerhalb einer Art- Katie
+
+ # BTW different sorts and environment- Rike
+
+  - Nährstoffaustausch
+  - Warnung vor Gefahren
 
 [WDR Plants communication](https://www1.wdr.de/wissen/natur/pflanzen-kommunikation-wurzeln-100.html)
 
-[Coaching Akademie](https://coaching-akademie.blog/wie-baeume-kommunizieren-und-was-wir-von-ihnen-lernen-koennen/)
 
-## Trees 
-## Bushes
-## Grass
-## Flowers
-## Cactus
+

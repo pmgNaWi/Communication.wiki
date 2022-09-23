@@ -4,3 +4,5 @@
 2. Was ist die Weltsprache und warum?
 3. Welche Arten der Kommunikation gibt es?
 4. Wie kann man mit Menschen die weit weg sind kommunizieren?
+
+## Welche Sprachen werden am meisten gesprochen?

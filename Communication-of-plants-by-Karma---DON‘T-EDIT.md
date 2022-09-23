@@ -1,9 +1,14 @@
 # outside communication
+  **BTW animals and plants**
+
+  **Innerhalb einer Art**
+
+  **BTW different sorts**
 # inside communication
 
-https://www1.wdr.de/wissen/natur/pflanzen-kommunikation-wurzeln-100.html
+[WDR Plants communication](https://www1.wdr.de/wissen/natur/pflanzen-kommunikation-wurzeln-100.html)
 
-https://coaching-akademie.blog/wie-baeume-kommunizieren-und-was-wir-von-ihnen-lernen-koennen/
+[Coaching Akademie](https://coaching-akademie.blog/wie-baeume-kommunizieren-und-was-wir-von-ihnen-lernen-koennen/)
 
 ## Trees 
 ## Bushes

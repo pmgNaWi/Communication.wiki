@@ -6,5 +6,4 @@ Weltweit muss, oder kann sich verständigen. Aber wie?
 4. Wie kann man mit Menschen die weit weg sind kommunizieren?
 
 ### Welche Sprachen werden am meisten gesprochen?
-
-Laut vielen soll Englisch die am meist gesprochene Sprache sei?
+Laut vielen soll Englisch die am meist gesprochene Sprache sein. Dies stimmt aber nicht.

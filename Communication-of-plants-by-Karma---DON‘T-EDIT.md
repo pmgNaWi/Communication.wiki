@@ -1,9 +1,9 @@
 
  # BTW animals and plants- Maria?
 
- # Innerhalb einer Art- Katie
-
- # BTW different sorts and environment- Rike
+ # Innerhalb einer Art- Rike, (Katie)
+- Buch: das geheime Leben der Bäume, Peter Wohlleben
+ # BTW different sorts and environment- Katie
 
   - Nährstoffaustausch
   - Warnung vor Gefahren

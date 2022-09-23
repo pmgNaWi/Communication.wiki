@@ -7,3 +7,4 @@ Weltweit muss, oder kann sich verständigen. Aber wie?
 
 ### Welche Sprachen werden am meisten gesprochen?
 Laut vielen soll Englisch die am meist gesprochene Sprache sein. Dies stimmt aber nicht.
+Die am meisten gesprochene Sprache ist chines

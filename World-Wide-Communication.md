@@ -1,4 +1,4 @@
-# Weltweit muss, oder kann sich verständigen. Aber wie?
+### Weltweit muss, oder kann sich verständigen. Aber wie?
 
 1. Welche Sprachen werden am meisten gesprochen?
 2. Was ist die Weltsprache und warum?

@@ -6,9 +6,9 @@ Weltweit muss, oder kann sich verständigen. Aber wie?
 4. Wie kann man mit Menschen die weit weg sind kommunizieren?
 
 ### Welche Sprachen werden am meisten gesprochen?
-Mittlerweile ist tatsächlich  Englisch die meist gesprochene Sprache der Welt. 1,5 Milliarden Menschen sprechen die Sprache weltweit.
-Dicht gefolgt kommt Mandarin Chinesisch mit 1,1 Milliarden Sprechern.
-Auf dem dritten Platz kommt Hindi mit 602,2 Millionen Sprechern. Zum Vergleich: Deutsch sprechen 134,6 Millionen Menschen. _(1)_
+Mittlerweile ist tatsächlich  Englisch die meist gesprochene Sprache der Welt. 1,5 Milliarden Menschen sprechen die Sprache weltweit. Englisch ist aber nur die Muttersprache von ca. 320 Millionen Menschen, die anderen haben Englisch dazu gelernt.
+Dicht gefolgt kommt Mandarin Chinesisch mit 1,1 Milliarden Sprechern, wovon aber ca. 870 Millionen Menschen Chinesische Mandarin als Hauptsprache sprechen. 
+Auf dem dritten Platz kommt Hindi mit 602,2 Millionen Sprechern. Zum Vergleich: Deutsch sprechen 134,6 Millionen Menschen. _(1)__2_
 
 ### Was ist die Weltsprache und warum?
 Wie wahrscheinlich allen bekannt ist Englisch die Weltsprache. Englisch sprechen wie oben schon genannt 1,5 Milliarden Menschen.

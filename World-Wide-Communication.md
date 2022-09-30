@@ -12,4 +12,4 @@ Auf dem dritten Platz kommt Hindi mit 602,2 Millionen Sprechern. Zum Vergleich: 
 
 ### Was ist die Weltsprache und warum?
 Wie wahrscheinlich allen bekannt ist Englisch die Weltsprache. Englisch sprechen wie oben schon genannt 1,5 Milliarden Menschen.
- Aber auch schon bevor Englisch die meist gesprochene Sprache der Welt war, war Englisch 
+ Aber auch schon bevor Englisch die meist gesprochene Sprache der Welt war, war Englisch schon die Weltsprache.

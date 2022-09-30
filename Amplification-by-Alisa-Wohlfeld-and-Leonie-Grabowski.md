@@ -10,10 +10,10 @@ Schall ist biologisch gesehen die „Reizung des Gehörs“ (1) er ist aber auch
 
 Schallwellen, also „die periodische Auslenkung angeregter Luftmoleküle“ (2) werden von schwingenden „Schallquellen“ (3) (das können Saiten, Platten, Luftsäulen o.Ä. sein) erzeugt. Die Schallgeschwindigkeit ist dabei abhängig von Faktoren wie u.a. der Luftfeuchtigkeit (—> Änderung der Dichte). (4)  
 
-(1): Quelle Schall, url einfügen (Kapitel 1.1)
+(1): [Quelle Schall] (https://media.dav-medien.de/sample/9783777625669_p.pdf) (Kapitel 1.1)
 
-(2): -“- (Kapitel 1.1.1, Beispiel)
+(2): [Quelle Schall] (https://media.dav-medien.de/sample/9783777625669_p.pdf) (Kapitel 1.1.1, Beispiel)
 
-(3): -“- (Kapitel 1.1.1)
+(3): [Quelle Schall] (https://media.dav-medien.de/sample/9783777625669_p.pdf) (Kapitel 1.1.1)
 
-(4): -“- (Kapitel 1.1.4, Schallgeschwindigkeit und Luftfeuchtigkeit)
+(4): [Quelle Schall] (https://media.dav-medien.de/sample/9783777625669_p.pdf) (Kapitel 1.1.4, Schallgeschwindigkeit und Luftfeuchtigkeit)

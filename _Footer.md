@@ -4,12 +4,9 @@ Finger weg von fremden Seiten!
 
 ***
 
-# Dankmarshausen 23.-25.09.2022
-
-# Marksuhl irgendwann im Oktober oder am ersten Novemberwochenende
-
+# Berka und Frauensee 30.09.-03.10.2022
 
 # Kirmes Oberellen 27. - 31.10.2022
 
-**Pflichtveranstaltung**
+# Marksuhl am ersten Novemberwochenende
 

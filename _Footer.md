@@ -10,6 +10,8 @@ Finger weg von fremden Seiten!
 
 # Oberzella 07.-10.10.2022
 
+# Fernbreitenbach 21.-23.10.2022
+
 # Kirmes Oberellen 27. - 31.10.2022
 
 # Marksuhl am ersten Novemberwochenende

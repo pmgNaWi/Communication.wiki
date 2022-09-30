@@ -2,11 +2,14 @@
 
 **in this wiki we will talk about amplification as a part of scientific communication.**
 
-# try-out
+# inhalt / gliederung 
 
-| Syntax | Description |
-| ----------- | ----------- |
-| Header | Title |
-| Paragraph | Text 
+# was ist Schall?
 
-![](https://img.fruugo.com/product/3/17/302043173_max.jpg)
+Schall ist biologisch gesehen die „Reizung des Gehörs“ [(1)] er ist aber auch als „Ausbreitung lokaler Druckschwankungen“ [(1)] bzw. die „Schwingung von Teilchen“ [(1)] in physikalischer Hinsicht. Das bedeutet, für die Übertragung von Schall müssen Moleküle anwesend sein. 
+
+Schallwellen, also „die periodische Auslenkung angeregter Luftmoleküle“ [(2)] werden von schwingenden „Schallquellen“ [(3)] (das können Saiten, Platten, Luftsäulen o.Ä. sein) erzeugt. 
+
+[(1)]: Quelle Schall, url einfügen (Kapitel 1.1)
+[(2)]: -“- (Kapitel 1.1.1, Beispiel)
+[(3)]: -“- (Kapitel 1.1.1)

@@ -11,5 +11,7 @@ Schall ist biologisch gesehen die „Reizung des Gehörs“ [(1)] er ist aber au
 Schallwellen, also „die periodische Auslenkung angeregter Luftmoleküle“ [(2)] werden von schwingenden „Schallquellen“ [(3)] (das können Saiten, Platten, Luftsäulen o.Ä. sein) erzeugt. 
 
 [(1)]: Quelle Schall, url einfügen (Kapitel 1.1)
+
 [(2)]: -“- (Kapitel 1.1.1, Beispiel)
+
 [(3)]: -“- (Kapitel 1.1.1)

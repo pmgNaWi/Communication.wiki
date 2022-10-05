@@ -1,6 +1,6 @@
 # e
 The human ear is indeed one of the most important body senses. It is not only for hearing tones, sounds and voices, but also controls our sense of balance. The ear is the most important tool of communication, because we do pretty much every social interaction throughout speaking. Also we can hear the sound of voices and therefore can decide on wether the other person is angry, sad, jealous or so on. But how exactly does this very complex system work? 
-Therefore I will first cover the different parts and stages of hearing and then go onto the frequency on wich we can hear. 
+To answer this question I will first cover the different parts and stages of hearing and then go onto the frequency on wich we can hear. 
 ## How do we hear?
 To understand how the human ear works we first need to know out of what parts it consists of.
 At first we have the outer ear. It is the visible part of our ear and the part wich receives the sound waves and passes them on to the middle ear. In the middle ear different parts, wich I will cover later, start swinging throughout the sound waves and transmits those swings to the inner ear. The cochlea, wich is situated in the inner ear receives the sound waves and sets the so called hair cells in motion. The hair cells convert the sound waves in electric nerv impulses. The last in the row is the auditory nerv. The auditory nerv connects the cochlea with the areas of the brain, wich are responsible for hearing. 

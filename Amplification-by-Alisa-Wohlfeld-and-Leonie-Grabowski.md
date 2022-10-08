@@ -4,16 +4,28 @@
 
 # inhalt / gliederung 
 
-# was ist Schall?
+# what’s amplification?
 
-Schall ist biologisch gesehen die „Reizung des Gehörs“ (1) er ist aber auch als „Ausbreitung lokaler Druckschwankungen“ (1) bzw. als die „Schwingung von Teilchen“ (1) in physikalischer Hinsicht zu verstehen. Das bedeutet, für die Übertragung von Schall müssen Moleküle anwesend sein. 
+to know about amplification, we must understand the principle of sound at first.
 
-Schallwellen, also „die periodische Auslenkung angeregter Luftmoleküle“ (2) werden von schwingenden „Schallquellen“ (3) (das können Saiten, Platten, Luftsäulen o.Ä. sein) erzeugt. Die Schallgeschwindigkeit ist dabei abhängig von Faktoren wie u.a. der Luftfeuchtigkeit (—> Änderung der Dichte). (4)  
+## what’s sound?
 
-(1): [Quelle Schall] (https://media.dav-medien.de/sample/9783777625669_p.pdf) (Kapitel 1.1)
+Sound, seen in a biological way, „triggers the listening organ“ (1a) but it‘s also understandable as „spreading of local pressure variations“ (1a) or as the „move of molecules“ (1a) in a physical way. Which means, for a transmission of sound molecules have to be around. 
 
-(2): [Quelle Schall] (https://media.dav-medien.de/sample/9783777625669_p.pdf) (Kapitel 1.1.1, Beispiel)
+> Schall ist biologisch gesehen die „Reizung des Gehörs“ (1a) er ist aber auch als „Ausbreitung lokaler Druckschwankungen“ (1a) bzw. als die „Schwingung von Teilchen“ (1a) in physikalischer Hinsicht zu verstehen. Das bedeutet, für die Übertragung von Schall müssen Moleküle anwesend sein. 
 
-(3): [Quelle Schall] (https://media.dav-medien.de/sample/9783777625669_p.pdf) (Kapitel 1.1.1)
+Soundwaves, which are „the periodic moving of stimulated airmolecules“ (1b), are made by swinging „soundsources“ (1c) (e.g. strings, plates, air columns,…). The speeds of sound depends on factors like air humidity (—> change of density). (1d)
+ 
+> Schallwellen, also „die periodische Auslenkung angeregter Luftmoleküle“ (1b) werden von schwingenden „Schallquellen“ (1c) (das können Saiten, Platten, Luftsäulen o.Ä. sein) erzeugt. Die Schallgeschwindigkeit ist dabei abhängig von Faktoren wie u.a. der Luftfeuchtigkeit (—> Änderung der Dichte). (1d)  
 
-(4): [Quelle Schall] (https://media.dav-medien.de/sample/9783777625669_p.pdf) (Kapitel 1.1.4, Schallgeschwindigkeit und Luftfeuchtigkeit)
+# sources
+
+(1): https://media.dav-medien.de/sample/9783777625669_p.pdf 
+
+> (1a): Kapitel 1.1
+
+> (1b): Kapitel 1.1.1
+
+> (1c): Kapitel 1.1.1 
+
+> (1d): Kapitel 1.1.4, Schallgeschwindigkeit und Luftfeuchtigkeit

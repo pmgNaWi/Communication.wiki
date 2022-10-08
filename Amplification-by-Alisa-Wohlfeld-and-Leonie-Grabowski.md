@@ -2,8 +2,6 @@
 
 **in this wiki we will talk about amplification as a part of scientific communication.**
 
-# inhalt / gliederung 
-
 # what’s amplification?
 
 to know about amplification, we must understand the principle of sound at first.
@@ -18,14 +16,18 @@ Soundwaves, which are „the periodic moving of stimulated airmolecules“ (1b),
  
 > Schallwellen, also „die periodische Auslenkung angeregter Luftmoleküle“ (1b) werden von schwingenden „Schallquellen“ (1c) (das können Saiten, Platten, Luftsäulen o.Ä. sein) erzeugt. Die Schallgeschwindigkeit ist dabei abhängig von Faktoren wie u.a. der Luftfeuchtigkeit (—> Änderung der Dichte). (1d)  
 
+# amplification
+
+# the use of amplification 
+
 # sources
 
 (1): https://media.dav-medien.de/sample/9783777625669_p.pdf 
 
-> (1a): Kapitel 1.1
+> (1a): chapter 1.1
 
-> (1b): Kapitel 1.1.1
+> (1b): chapter 1.1.1
 
-> (1c): Kapitel 1.1.1 
+> (1c): chapter 1.1.1 
 
-> (1d): Kapitel 1.1.4, Schallgeschwindigkeit und Luftfeuchtigkeit
+> (1d): chapter 1.1.4, sound speed and air humidity

@@ -3,6 +3,18 @@
 
  # Innerhalb einer Art- Rike, (Katie)
 - Buch: das geheime Leben der Bäume, Peter Wohlleben
+- [Intelligenz der Pflanzen](https://www.deutschlandfunkkultur.de/die-intelligenz-der-pflanzen-102.html)
+
+## Communication of plants: intraspecific (innerartlich)
+
+**Einleitung**
+
+Nicht nur wir Menschen, auch Pflanzen kommunizieren untereinander. Doch gibt es beim Menschen nur eine “Art” , den Homo Sapiens. Unsere Kommunikation untereinander, zumindest verbal, kann jedoch trotzdem durch die Sprachbarriere stark eingeschränkt werden. Wie ist das bei Pflanzen? Haben auch sie verschiedene Sprachen oder Besonderheiten der Kommunikation innerhalb einer Art? Oder abhängig vom Gebiet, in dem sie leben? Denn sie könnten sich ja auch dadurch an einen Lebensraum anpassen. Und welche Formen der Kommunikation gibt es bei ihnen bzw. gibt es so etwas wie eine „Pflanzensprache“ überhaupt? In diesem Blogbeitrag möchte ich u.a. auf diese Fragen eingehen und mich dem aktuellen Stand der Forschung zur Kommunikation von Pflanzen innerhalb einer Art widmen. Denn eins steht mittlerweile fest: auch sie tauschen sich untereinander aus, nur eben ein bisschen anders als Menschen und vielleicht nicht auf den ersten Blick bemerkbar.
+
+**Hauptteil**
+
+
+**Fazit**
  # BTW different sorts and environment- Katie
 
   - Nährstoffaustausch

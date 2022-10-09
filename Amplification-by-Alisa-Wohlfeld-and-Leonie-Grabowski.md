@@ -18,6 +18,11 @@ Soundwaves, which are „the periodic moving of stimulated airmolecules“ (1b),
 
 # amplification
 
+Amplifiers use transistors to increase the electric signals that are converted into sound by the amplifier.
+ 
+> In Verstärkern werden zur Verstärkung der elektrischen Signale Transistoren genutzt, die vom Verstärker in Töne umgewandelt werden.
+
+# transistors
 # the use of amplification 
 
 # sources

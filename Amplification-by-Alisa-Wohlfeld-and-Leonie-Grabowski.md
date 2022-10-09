@@ -12,7 +12,7 @@ Sound, seen in a biological way, „triggers the listening organ“ (1a) but it�
 
 > Schall ist biologisch gesehen die „Reizung des Gehörs“ (1a) er ist aber auch als „Ausbreitung lokaler Druckschwankungen“ (1a) bzw. als die „Schwingung von Teilchen“ (1a) in physikalischer Hinsicht zu verstehen. Das bedeutet, für die Übertragung von Schall müssen Moleküle anwesend sein. 
 
-Soundwaves, which are „the periodic moving of stimulated airmolecules“ (1b), are made by swinging „soundsources“ (1c) (e.g. strings, plates, air columns,…). The speeds of sound depends on factors like air humidity (—> change of density). (1d)
+Soundwaves, which are „the periodic moving of stimulated airmolecules“ (1b), are made by swinging „soundsources“ (1c) (e.g. strings, plates, air columns,…). The speed of sound depends on factors like air humidity (—> change of density). (1d)
  
 > Schallwellen, also „die periodische Auslenkung angeregter Luftmoleküle“ (1b) werden von schwingenden „Schallquellen“ (1c) (das können Saiten, Platten, Luftsäulen o.Ä. sein) erzeugt. Die Schallgeschwindigkeit ist dabei abhängig von Faktoren wie u.a. der Luftfeuchtigkeit (—> Änderung der Dichte). (1d)  
 

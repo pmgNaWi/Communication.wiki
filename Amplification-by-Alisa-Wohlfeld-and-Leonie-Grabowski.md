@@ -50,6 +50,9 @@ And if you want to know more about semiconductors, you can read the short chapte
 
 ![Schaltkreise mit Transistor](http://www.generalatomic.com/teil1/abb22.gif)
 
+# semiconductor
+
+
 # the use of amplification 
 
 # sources

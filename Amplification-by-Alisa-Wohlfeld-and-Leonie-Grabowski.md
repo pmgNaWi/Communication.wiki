@@ -30,7 +30,7 @@ There are two types of amplifiers. The first one, the tube amplifier is the olde
 
 A transistor contains of:
 
-> Ein Transistor besteht aus: 
+> Ein Transistor besteht aus (2a): 
 >* 3 Halbleiter Kristallen (meist Silizium)
 >> 1. die Basis (dünne Schicht)
 >> 2. der Collector (dickere Schicht, außen)
@@ -51,3 +51,8 @@ A transistor contains of:
 > (1c): chapter 1.1.1 
 
 > (1d): chapter 1.1.4, sound speed and air humidity
+
+(2): http://www.generalatomic.com
+
+> (2a): 
+

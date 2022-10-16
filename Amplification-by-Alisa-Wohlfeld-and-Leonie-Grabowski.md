@@ -35,6 +35,7 @@ A transistor contains of (2a):
 3. the emitter (thin layer)
 
 But a transistor won‘t work without a power circuit, that is why you can see one in the picture below. ⤵️
+And if you want to know more about semiconductors, you can read the short chapter and/or follow the link for a more extended explanation. 
 
 > Ein Transistor besteht aus (2a): 
 >* 3 Halbleiter Kristallen (meist Silizium)
@@ -42,7 +43,8 @@ But a transistor won‘t work without a power circuit, that is why you can see o
 >> 2. der Collector (dickere Schicht, außen)
 >> 3. der Emitter (dickere Schicht, außen)
 >
-> Da ein Transistor ohne ein Stromkreis nicht funktionieren kann, ist im unteren Bild einer zusehen. ⤵️ 
+> Da ein Transistor ohne ein Stromkreis nicht funktionieren kann, ist im unteren Bild einer zusehen. ⤵️
+> Und wenn du noch mehr über Halbleiter wissen willst, kannst du das dazugehörige Kapitel lesen und/oder dem link für ausführlicheren Erklärungen folgen.  
 
 ![Schaltkreise mit Transistor](http://www.generalatomic.com/teil1/abb22.gif)
 

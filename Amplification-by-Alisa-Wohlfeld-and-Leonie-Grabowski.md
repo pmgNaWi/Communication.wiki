@@ -16,13 +16,11 @@ Soundwaves, which are „the periodic moving of stimulated airmolecules“ (1b),
  
 > Schallwellen, also „die periodische Auslenkung angeregter Luftmoleküle“ (1b) werden von schwingenden „Schallquellen“ (1c) (das können Saiten, Platten, Luftsäulen o.Ä. sein) erzeugt. Die Schallgeschwindigkeit ist dabei abhängig von Faktoren wie u.a. der Luftfeuchtigkeit (—> Änderung der Dichte). (1d)  
 
-# amplification
+# transistors
 
 Amplifiers use transistors to increase the electric signals that are converted into sound by the amplifier.
  
 > In Verstärkern werden zur Verstärkung der elektrischen Signale Transistoren genutzt, die vom Verstärker in Töne umgewandelt werden.
-
-## transistors
 
 There are two types of amplifiers. The first one, the tube amplifier is the older one, which I will talk about very briefly. The second kind, the amplifier that uses transistors, is the technology I will talk about mainly. 
 

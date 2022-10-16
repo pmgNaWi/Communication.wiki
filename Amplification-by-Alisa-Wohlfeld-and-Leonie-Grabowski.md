@@ -23,6 +23,13 @@ Amplifiers use transistors to increase the electric signals that are converted i
 > In Verstärkern werden zur Verstärkung der elektrischen Signale Transistoren genutzt, die vom Verstärker in Töne umgewandelt werden.
 
 # transistors
+
+There are two types of amplifiers. The first one, the tube amplifier is the older one, which I will talk about very briefly. The second kind, the amplifier that uses transistors, is the technology I will talk about mainly. 
+
+> Es gibt zwei Arten von Verstärkern. Der erste, der Röhrenverstärker ist Älter, weshalb ich nur sehr knapp davon erzählen werde. Der zweite Art, ein Verstärker der Transistoren nutzt, ist die Technologie, über die ich hauptsächlich berichten werde.
+
+
+
 # the use of amplification 
 
 # sources

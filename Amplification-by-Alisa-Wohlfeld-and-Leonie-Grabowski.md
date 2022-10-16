@@ -43,6 +43,7 @@ But a transistor won‘t work without a power circuit, that is why you can see o
 >> 3. der Emitter (dickere Schicht, außen)
 >
 > Da ein Transistor ohne ein Stromkreis nicht funktionieren kann, ist im unteren Bild einer zusehen. ⤵️ 
+
 ![Schaltkreise mit Transistor](http://www.generalatomic.com/teil1/abb22.gif)
 
 # the use of amplification 

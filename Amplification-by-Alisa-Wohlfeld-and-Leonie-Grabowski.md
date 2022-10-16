@@ -26,6 +26,8 @@ There are two types of amplifiers. The first one, the tube amplifier is the olde
 
 > Es gibt zwei Arten von Verstärkern. Der erste, der Röhrenverstärker ist älter, weshalb ich nur sehr knapp davon erzählen werde. Der zweite Art, ein Verstärker der Transistoren nutzt, ist die Technologie, über die ich hauptsächlich berichten werde.
 
+## what‘s a transistor
+
 
 
 # the use of amplification 

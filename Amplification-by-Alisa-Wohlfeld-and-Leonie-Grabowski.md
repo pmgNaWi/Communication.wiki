@@ -36,6 +36,8 @@ A transistor contains of:
 >> 2. der Collector (dickere Schicht, außen)
 >> 3. der Emitter (dickere Schicht, außen)
 
+![Schaltkreise mit Transistor](http://www.generalatomic.com/teil1/abb22.gif)
+
 # the use of amplification 
 
 # sources

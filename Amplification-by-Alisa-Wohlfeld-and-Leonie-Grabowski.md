@@ -29,6 +29,10 @@ There are two types of amplifiers. The first one, the tube amplifier is the olde
 ## what‘s a transistor
 
 A transistor contains of:
+* 3 semiconductor (often silicon)
+1. the base (thin layer)
+2. the collector (thick layer)
+3. the emitter (thin layer)
 
 > Ein Transistor besteht aus (2a): 
 >* 3 Halbleiter Kristallen (meist Silizium)

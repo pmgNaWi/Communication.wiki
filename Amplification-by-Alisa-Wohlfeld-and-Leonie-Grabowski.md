@@ -28,7 +28,7 @@ There are two types of amplifiers. The first one, the tube amplifier is the olde
 
 ## what‘s a transistor
 
-A transistor contains of:
+A transistor contains of (2a):
 * 3 semiconductor (often silicon)
 1. the base (thin layer)
 2. the collector (thick layer)
@@ -62,5 +62,6 @@ But a transistor won‘t work without a power circuit, that is why you can see o
 
 (2): http://www.generalatomic.com
 
-> (2a): 
+> (2a): B.IV (4. Immer noch wichtig - der Transistor)
+
 

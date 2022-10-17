@@ -13,6 +13,7 @@ Nicht nur wir Menschen, auch Pflanzen kommunizieren untereinander. Doch gibt es 
 
 **Hauptteil**
 
+Auch wenn man es im ersten Moment beim Spaziergang durch den Wald nicht unbedingt mitbekommt, auch Pflanzen (ich fokussiere mich 
 
 **Fazit**
  # BTW different sorts and environment- Katie

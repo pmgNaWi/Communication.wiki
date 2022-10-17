@@ -1,4 +1,3 @@
-# Sign Language / Gebärdensprache
 # Allgemeine Merkmale 
 # Funktion der Gebärdensprache 
 
@@ -21,3 +20,21 @@ Die Grammatik ist etwas speziell in der Gebärdensprache. Der Satzbau geht zum B
 # Verschriftlichung
 
 # Medien im Bezug auf Gebärdensprache 
+
+## TV Sendungen mit Gebärdensprache 
+
+„Sehen Stadt“ hören ist die Serie mit den meisten Einblendung von Gebärdensprachdolmetschern. Aber viele Sender wie WDR, MDR, ARD, Tagesschau, NDR, online Plattformen wie „TV Butler“ und viele Kinderkanäle bieten Sendung mit Gebärdensprachdolmetschern im Internet an. Trotzdem können Menschen die unter Taubheit leiden auch Sendungen ohne Gebärdensprachdolmetschern gucken, da viele gebührenfinanzierte öffentlich-rechtliche Sender, Untertitel anbieten. Im Gegensatz zu den Privatsendern, die dies oft nicht tun. In den USA sind ganze hundert Prozent der Sender mit Untertiteln, in Großbritannien ebenso, in den Niederlanden 80% und in Deutschland weniger, da Deutschland ein sogenanntes „Entwicklungsland“ in diesem Thema ist.
+
+## Hand-Drauf
+
+Hand drauf ist ein online Kanal der Themen und News für die #Deaf-Community auf Plattformen wie Instagram oder Facebook teilt. Alles auf dem Kanal ist ohne Ton und mit Gebärdensprache dargestellt. Das aktuelle Thema vom 7. Oktober 2022 ist die Drag Queen Victoria Hell, die Ihren speziellen Beruf mit Gebärdensprache vorstellt. Auf dem Kanal ist es sehr wichtig dass alles respektvoll und auf Augenhöhe dargestellt wird. Dieser Kanal arbeitet zusammen mit Funk. Zudem habe ich mir mal ein Interview von der Autorin Iris Meinhardt angehört, welche bei Hand-Drauf arbeitet. Sie meint, dass der Kanal öffentliche Perspektiven verändern will und die kulturelle sprachliche Minderheit verringern will. Außerdem sollen hörende Menschen von dem Kanal profitieren und größere Einblicke in die Welt der Gehörlosen bekommen. Sie geht außerdem auf das Thema Diskriminierung von Behinderten ein und zwar nämlich auf das sogenannte in Schubladen stecken. Sie nennt ein interessantes Beispiel nämlich Harry Potter: dort gibt es nämlich die Muggel- und die Zauberwelt Und wie wir alle wissen ist die Muggelwelt der Zauberwelt unterlegen, da die Muggel keine Zauberkräfte haben (Muggel sollen die Gehörlosen darstellen in dem Beispiel). 
+
+## Manimundo 
+
+Manimundo ist ebenfalls ein online Kanal der ohne Ton und mit Gebärdensprache geführt wird. Auf dem Kanal geht es hauptsächlich um das Gebärdensprache lernen. Das lernen erfolgt  zum Beispiel mit Online-Lernkarten oder der „Gebärde der Woche“, wo speziell eine Gebärde dargestellt und erklärt wird. Außerdem gibt es dort das Format „Schon gewusst?“. Damit wollen Sie den hörenden Menschen einfache, kleine aber trotzdem interessante Fakten rund um die Gebärdensprache beibringen. Dieser Kanal ist ebenfalls auf der Plattform Instagram aber, sie bieten auch Online- und Vorortkurse an, die wiederum Geld kosten.
+
+# Berufliche Bildung mit Gebärdensprache 
+
+Rein theoretisch können Gehörlose oder Menschen mit Hörbehinderung jede Ausbildung machen, natürlich kommt es trotzdem auf den Berufswunsch und die jeweiligen Ausbildungsbetriebe an. Hilfsagenturen bieten aber technische und persönliche Unterstützungsmöglichkeiten an. Technische Hilfsmittel sind optische Signalgeber oder Vibrationsmelder, aber unter bestimmten Voraussetzungen gibt es auch spezielle Dolmetscher oder Schulungen für das eigene Personal. Ansprechpartner dafür sind die regionalen Integrationsfachdienste oder das Team Reha/ SB der Agentur für Arbeit. Leider gibt es auch viele Betriebe die sich nicht für Gehörlose engagieren, obwohl hörbehinderte Azubis, beziehungsweise die jeweiligen Betriebe einen Anspruch auf Fördermittel haben. Diese Fördermittel kommen von der regionalen Agentur für Arbeit. Berufe für Gehörlose sind zum Beispiel Gebärdensprachdolmetscher, Mediengestalter und noch viele mehr. Außerdem gibt es die BBW‘s, diese sind Berufsbildungswerke für hörgeschädigte Menschen. Eins davon ist zum Beispiel das Berufsbildungswerk in Leipzig.
+
+

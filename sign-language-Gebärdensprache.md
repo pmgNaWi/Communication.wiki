@@ -56,6 +56,27 @@ Hand drauf ist ein online Kanal der Themen und News für die #Deaf-Community auf
 
 Manimundo ist ebenfalls ein online Kanal der ohne Ton und mit Gebärdensprache geführt wird. Auf dem Kanal geht es hauptsächlich um das Gebärdensprache lernen. Das lernen erfolgt  zum Beispiel mit Online-Lernkarten oder der „Gebärde der Woche“, wo speziell eine Gebärde dargestellt und erklärt wird. Außerdem gibt es dort das Format „Schon gewusst?“. Damit wollen Sie den hörenden Menschen einfache, kleine aber trotzdem interessante Fakten rund um die Gebärdensprache beibringen. Dieser Kanal ist ebenfalls auf der Plattform Instagram aber, sie bieten auch Online- und Vorortkurse an, die wiederum Geld kosten.
 
+# Schwierigkeiten im Leben Gehörloser
+
+## Fragestellung: Wie hören Gehörlose das Telefon oder ihre Haustürklingel eigentlich?
+
+Es gibt super teure Hightech-Klingeln, die in jedem Raum ein Lichtsignal abgeben, dies ist auch bei einem neumodisch gebauten Wecker vorhanden. Bei einem Telefon ist es etwas schwieriger, es gibt Schreibtelefone, aber auch Bildtelefone, aber nicht jeder hat eins im Besitz. Neue Techniken wie Skype erleichtern ihnen das Leben, aber dazu ist ein Gebärdendolmetscher benötigt. Beim Fernsehen ist es nicht so schwierig, denn es gibt viele Sendungen die übersetzt werden oder einen Untertitel vorweisen. Außerdem gibt es Signalanlagen, die akustische Geräusche in Licht- oder Vibrationsignale umwandeln. Die Gehörlosen unterscheiden je nach Signal quelle in Blinkzeichen bzw. Vibrationsrhytmen. Diese Lichtsignalanlagen werden über Steckdosen angeschlossen.
+
+## Was müssen Hörende in der laut sprachlichen Kommunikation mit Gehörlosen beachten?
+Lippenlesen ist für die meisten Gehörlosen sehr anstrengen und braucht vollste Konzentration. 30% der Lippenbewegungen sind optimal wahrnehmbar, dennoch sind die restlichen 70% schwer wahrnehmbar und werden meistens erraten. Deswegen gibt es einzige Kommunikatiosregeln für ein gutes Verständnis gegenüber der erkrankten Person:
+• Blickkontakt halten
+• Lichtverhältnisse beachten
+• Mund nicht bedecken
+• langsame und deutliche Aussprache (nicht lauter als üblich) A, lautes Sprechen = verzerrte
+Gesicht züge = erschwertes Absehen
+• deutliche Mimik und Gestik, sowie natürliche Gebärden
+• kurze, klare Sätze
+• möglichst Hochdeutsch sprechen, Dialekte sind schwieriger
+• Ansprechen eines Gehörlosen mit Aufmerksamkeit erregenden Wink-Bewegungen
+• ggf. durch Berührungen Aufmerksamkeit erregen
+• Unterhaltungen können auch schriftlich ablaufen (z.B. auf einem Block)
+• ggf. Gebärdensprache lernen
+
 # Berufliche Bildung mit Gebärdensprache 
 
 Rein theoretisch können Gehörlose oder Menschen mit Hörbehinderung jede Ausbildung machen, natürlich kommt es trotzdem auf den Berufswunsch und die jeweiligen Ausbildungsbetriebe an. Hilfsagenturen bieten aber technische und persönliche Unterstützungsmöglichkeiten an. Technische Hilfsmittel sind optische Signalgeber oder Vibrationsmelder, aber unter bestimmten Voraussetzungen gibt es auch spezielle Dolmetscher oder Schulungen für das eigene Personal. Ansprechpartner dafür sind die regionalen Integrationsfachdienste oder das Team Reha/ SB der Agentur für Arbeit. Leider gibt es auch viele Betriebe die sich nicht für Gehörlose engagieren, obwohl hörbehinderte Azubis, beziehungsweise die jeweiligen Betriebe einen Anspruch auf Fördermittel haben. Diese Fördermittel kommen von der regionalen Agentur für Arbeit. Berufe für Gehörlose sind zum Beispiel Gebärdensprachdolmetscher, Mediengestalter und noch viele mehr. Außerdem gibt es die BBW‘s, diese sind Berufsbildungswerke für hörgeschädigte Menschen. Eins davon ist zum Beispiel das Berufsbildungswerk in Leipzig.

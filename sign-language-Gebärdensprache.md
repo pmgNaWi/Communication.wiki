@@ -67,8 +67,7 @@ Lippenlesen ist für die meisten Gehörlosen sehr anstrengen und braucht vollste
 - Blickkontakt halten
 - Lichtverhältnisse beachten
 - Mund nicht bedecken
-- langsame und deutliche Aussprache (nicht lauter als üblich) A, lautes Sprechen = verzerrte
-Gesicht züge = erschwertes Absehen
+- langsame und deutliche Aussprache (nicht lauter als üblich) => lautes Sprechen führt zu verzerrten Gesichtszügen, dadurch hat der zu lesende ein erschwertes Ablesen
 - deutliche Mimik und Gestik, sowie natürliche Gebärden
 - kurze, klare Sätze
 - möglichst Hochdeutsch sprechen, Dialekte sind schwieriger

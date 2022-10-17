@@ -64,18 +64,18 @@ Es gibt super teure Hightech-Klingeln, die in jedem Raum ein Lichtsignal abgeben
 
 ## Was müssen Hörende in der laut sprachlichen Kommunikation mit Gehörlosen beachten?
 Lippenlesen ist für die meisten Gehörlosen sehr anstrengen und braucht vollste Konzentration. 30% der Lippenbewegungen sind optimal wahrnehmbar, dennoch sind die restlichen 70% schwer wahrnehmbar und werden meistens erraten. Deswegen gibt es einzige Kommunikatiosregeln für ein gutes Verständnis gegenüber der erkrankten Person:
-• Blickkontakt halten
-• Lichtverhältnisse beachten
-• Mund nicht bedecken
-• langsame und deutliche Aussprache (nicht lauter als üblich) A, lautes Sprechen = verzerrte
+- Blickkontakt halten
+- Lichtverhältnisse beachten
+- Mund nicht bedecken
+- langsame und deutliche Aussprache (nicht lauter als üblich) A, lautes Sprechen = verzerrte
 Gesicht züge = erschwertes Absehen
-• deutliche Mimik und Gestik, sowie natürliche Gebärden
-• kurze, klare Sätze
-• möglichst Hochdeutsch sprechen, Dialekte sind schwieriger
-• Ansprechen eines Gehörlosen mit Aufmerksamkeit erregenden Wink-Bewegungen
-• ggf. durch Berührungen Aufmerksamkeit erregen
-• Unterhaltungen können auch schriftlich ablaufen (z.B. auf einem Block)
-• ggf. Gebärdensprache lernen
+- deutliche Mimik und Gestik, sowie natürliche Gebärden
+- kurze, klare Sätze
+- möglichst Hochdeutsch sprechen, Dialekte sind schwieriger
+- Ansprechen eines Gehörlosen mit Aufmerksamkeit erregenden Wink-Bewegungen
+- ggf. durch Berührungen Aufmerksamkeit erregen
+- Unterhaltungen können auch schriftlich ablaufen (z.B. auf einem Block)
+- ggf. Gebärdensprache lernen
 
 # Berufliche Bildung mit Gebärdensprache 
 

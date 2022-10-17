@@ -20,7 +20,27 @@ Das Schriftsystem der Gebärdensprache besteht aus leicht verständlich visuelle
 
 Die Grammatik ist etwas speziell in der Gebärdensprache. Der Satzbau geht zum Beispiel von Ort- und Zeitangaben -> Subjekt -> Objekt und zum Verb. Ein Beispiel dafür ist statt:„Du gehst heute ins Theater“ nämlich „Heute du Theater gehst“. Zudem gibt es verschiedene „Ethnologue“ (soz. Sprachen), also weltweit über hundert Gebärdensprache und Dialekte.
 
-# Verschriftlichung
+# Geschichte der Gebärdensprache
+
+## 16. Jahrhundert
+
+1570 fand der erste gehörlosen Unterricht in einer Kirche in Spanien statt. Dabei nahmen Mönche das Fingeralphabet zur Hilfe. Nachdem verbreitete sich das Fingeralphabet um die ganze Welt und wurde teils als Ein-Hand-, teils als Zwei-Hand-Alphabet bezeichnet. 
+
+## 18. Jahrhundert
+
+Samuel Heinicke unterrichtete als erster in Deutschland in Eppendorf bei Hamburg Gehörlose und gründete die die erste Taubstummenanstalt in Leipzig. Er führte den Unterricht in Lautsprache durch und dies wurde dann später auch als deutsche Methode bezeichnet. Er stand im brieflichem Kontakt mit Abbe' de l'Epée woraus sich aber schnell ein Streit entwickelte. Samuel Heinicke war nämlich der Meinung eine orale Unterrichtsform ein zuführen und die Gehörlosen an die hörende Umwelt anzupassen. Das Ziel von Abbe' de l'Epée war jedoch, die geistliche Entwicklung der Gehörlosen zu fördern.
+
+## 19. Jahrhundert
+
+1835 wurde die erste gehörlosen Kirche in Edinburgh erbaut. Daraufhin gründete Hugo von Schütz die erste Gehörlosen Schule in Deutschland 1821. Schleswig-Holstein (damals Dänemark) führte als erstes Land in der EU und Deutscgland die Schulpflicht für die Gehörlose ein. Viele Länder übernahmen unsere deutsche Unterrichtsmethoden, aber es entstanden Uneinigkeiten über diese Form. Schließlich wurde die Gebärdensprache als neue Sprache in unserem Land abgelehnt, da sie nicht zusätzlich die Pädagogen mit der Fortbildung zwingen wollten.
+
+## 20. Jahrhundert
+
+Der Amerikaner Linguist William Stoke veröffentlichte 1960 eine Schrift über die bildhafte Sprache und baute damit einige der bis dahin bestehenden Vorurteile ab. Die Gebärde wurde somit als primitive Sprache der Gehörlosen anerkannt, denn Linguist beschrieb die Sprache als sprachliche Struktur und zeigte, dass diese Sprache als vollwertig anerkannt werden sollte.1982/83 wurde die erste Forschungsstelle an der Universität Hamburg gegründet und 1985 entstand eine erstmalige Referierung der Grammatik von der Gebärdensprache. 1987 eröffnete man ein Zentrum für Deutsche Gebärdensprache und Kommunikation Gehörloser. 1988 wurde die Sprache  von dem Europäische Parlament anerkannt. 1991 fand das erste Gebärdensprachfestival in Berlin statt.
+
+## 21. Jahrhundert
+
+Die deutsche Gebärdensprache steht am Beginn einer neuen Wertschätzung und am 1. Mai 2002 bekommt sie eine Anerkennung in der Bundesrepublik Deutschlands. Die offizielle weltweite Anerkennung war im Jahre 2006.
 
 # Medien im Bezug auf Gebärdensprache 
 

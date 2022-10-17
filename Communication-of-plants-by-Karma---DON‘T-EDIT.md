@@ -13,7 +13,7 @@ Nicht nur wir Menschen, auch Pflanzen kommunizieren untereinander. Doch gibt es 
 
 **Hauptteil**
 
-Auch wenn man es im ersten Moment beim Spaziergang durch den Wald nicht unbedingt mitbekommt, auch Pflanzen (ich fokussiere mich 
+Auch wenn man es im ersten Moment beim Spaziergang durch den Wald nicht unbedingt mitbekommt, auch Pflanzen (ich fokussiere mich in meinem Beitrag hauptsächlich auf Bäume) betreiben eine rege Kommunikation, welche teilweise erstaunliche Ähnlichkeiten zu denen der Menschen aufweist. Auch wenn es in der Forstwirtschaft oft anders gepredigt wird, herrscht bei Bäumen (innerhalb einer Art) selten ein starker Konkurrenzkampf (wenn sie in natürlichen Wäldern wachsen) nach dem Prinzip: nur der Stärkste überlebt. Dies hat einen ganz simplen Grund: Bäume sind als Einzelgänger viel empfindlicher. Das gilt nicht nur für den Schädlingsbefall, sondern beginnt schon 
 
 **Fazit**
  # BTW different sorts and environment- Katie

@@ -1,4 +1,4 @@
-# Allgemeine Merkmale 
+# Allgemeine Merkmale [1^] [^3] [^5]
 
 Die Gebärdensprache ist eine visuelle oder auch manuelle Sprache, d. h. es wird ein Ausdruck von manuellen und non manuellen Sprachmittleln übermittelt. Dabei werden viele Bewegungen des Körpers mit einbezogen, zum Beispiel die Blickrichtung, die Hände bringen oft auch die Mimik herüber, … . Allgemein wird die Gebärdensprache auch als bildhafte Sprache bezeichnet. Die deutsche Gebärdensprache ist eigenständig, d. h. sie ist nicht international wie manch andere, denn sie unterschiedet sich in der Grammatik und Linguistik. Das besonderste Element dieser Sprache ist das kommunizieren mit Händen/ Fingern. Es ist außerdem sehr bewundernswert das Alphabet (Fingeralphabet) anhand verschiedener Handformen darzustellen. Dieses Fingeralphabet dient dazu ein Wort zu buchstabieren, was keine spezielle Handbewegung vorweist, wie zum Beispiel Eigennamen, Fremdwörter oder unbekannte Begriffe. Voll annerkannt wurde die Sprache aber erst durch eine sprachwissenschaftliche Forschung in den 1960er. Es gibt weltweit rund 70 Millionen gehörlose Menschen, aber nicht alle können die Gebärdensprache. Die Gebärdensprache ist nicht international, d. h. jede Gebärdensprache aus einem anderen Land ist individuell. In der Deutschland sind ca. 300.000 Menschen an der Gehörlosigkeit erkrankt und die Sprache wurde in Deutschland 2002 als vollwertige Sprache anerkannt. Es gibt natürlich auch verschiedene Gebärdendialekte, wie sie auch bei uns in der deutschen Sprache bestehen. Diese Sprache wird von Gehörlosen und stark schwerhörigen Menschen genutzt. Diese Sprache schafft für erkrankte Menschen die Voraussetzung für eine normale Kommunikation über komplizierte Sachverhalte, Gedanken, Emotionen, … .
 
@@ -24,7 +24,7 @@ Das Schriftsystem der Gebärdensprache besteht aus leicht verständlich visuelle
 
 Die Grammatik ist etwas speziell in der Gebärdensprache. Der Satzbau geht zum Beispiel von Ort- und Zeitangaben -> Subjekt -> Objekt und zum Verb. Ein Beispiel dafür ist statt:„Du gehst heute ins Theater“ nämlich „Heute du Theater gehst“. Zudem gibt es verschiedene „Ethnologue“ (soz. Sprachen), also weltweit über hundert Gebärdensprache und Dialekte.
 
-# Geschichte der Gebärdensprache
+# Geschichte der Gebärdensprache [^7] [^9]
 
 ## 16. Jahrhundert
 
@@ -60,13 +60,13 @@ Hand drauf ist ein online Kanal der Themen und News für die #Deaf-Community auf
 
 Manimundo ist ebenfalls ein online Kanal der ohne Ton und mit Gebärdensprache geführt wird. Auf dem Kanal geht es hauptsächlich um das Gebärdensprache lernen. Das lernen erfolgt  zum Beispiel mit Online-Lernkarten oder der „Gebärde der Woche“, wo speziell eine Gebärde dargestellt und erklärt wird. Außerdem gibt es dort das Format „Schon gewusst?“. Damit wollen Sie den hörenden Menschen einfache, kleine aber trotzdem interessante Fakten rund um die Gebärdensprache beibringen. Dieser Kanal ist ebenfalls auf der Plattform Instagram aber, sie bieten auch Online- und Vorortkurse an, die wiederum Geld kosten.
 
-# Schwierigkeiten im Leben Gehörloser
+# Schwierigkeiten im Leben Gehörloser [^11]
 
 ## Fragestellung: Wie hören Gehörlose das Telefon oder ihre Haustürklingel eigentlich?
 
 Es gibt super teure Hightech-Klingeln, die in jedem Raum ein Lichtsignal abgeben, dies ist auch bei einem neumodisch gebauten Wecker vorhanden. Bei einem Telefon ist es etwas schwieriger, es gibt Schreibtelefone, aber auch Bildtelefone, aber nicht jeder hat eins im Besitz. Neue Techniken wie Skype erleichtern ihnen das Leben, aber dazu ist ein Gebärdendolmetscher benötigt. Beim Fernsehen ist es nicht so schwierig, denn es gibt viele Sendungen die übersetzt werden oder einen Untertitel vorweisen. Außerdem gibt es Signalanlagen, die akustische Geräusche in Licht- oder Vibrationsignale umwandeln. Die Gehörlosen unterscheiden je nach Signal quelle in Blinkzeichen bzw. Vibrationsrhytmen. Diese Lichtsignalanlagen werden über Steckdosen angeschlossen.
 
-## Was müssen Hörende in der laut sprachlichen Kommunikation mit Gehörlosen beachten?
+## Was müssen Hörende in der laut sprachlichen Kommunikation mit Gehörlosen beachten? [^13] [^15]
 Lippenlesen ist für die meisten Gehörlosen sehr anstrengen und braucht vollste Konzentration. 30% der Lippenbewegungen sind optimal wahrnehmbar, dennoch sind die restlichen 70% schwer wahrnehmbar und werden meistens erraten. Deswegen gibt es einzige Kommunikatiosregeln für ein gutes Verständnis gegenüber der erkrankten Person:
 - Blickkontakt halten
 - Lichtverhältnisse beachten
@@ -80,7 +80,7 @@ Lippenlesen ist für die meisten Gehörlosen sehr anstrengen und braucht vollste
 - Unterhaltungen können auch schriftlich ablaufen (z.B. auf einem Block)
 - ggf. Gebärdensprache lernen
 
-# Berufliche Bildung mit Gebärdensprache [^18]
+# Berufliche Bildung mit Gebärdensprache [^17]
 
 Rein theoretisch können Gehörlose oder Menschen mit Hörbehinderung jede Ausbildung machen, natürlich kommt es trotzdem auf den Berufswunsch und die jeweiligen Ausbildungsbetriebe an. Hilfsagenturen bieten aber technische und persönliche Unterstützungsmöglichkeiten an. Technische Hilfsmittel sind optische Signalgeber oder Vibrationsmelder, aber unter bestimmten Voraussetzungen gibt es auch spezielle Dolmetscher oder Schulungen für das eigene Personal. Ansprechpartner dafür sind die regionalen Integrationsfachdienste oder das Team Reha/ SB der Agentur für Arbeit. Leider gibt es auch viele Betriebe die sich nicht für Gehörlose engagieren, obwohl hörbehinderte Azubis, beziehungsweise die jeweiligen Betriebe einen Anspruch auf Fördermittel haben. Diese Fördermittel kommen von der regionalen Agentur für Arbeit. Berufe für Gehörlose sind zum Beispiel Gebärdensprachdolmetscher, Mediengestalter und noch viele mehr. Außerdem gibt es die BBW‘s, diese sind Berufsbildungswerke für hörgeschädigte Menschen. Eins davon ist zum Beispiel das Berufsbildungswerk in Leipzig.
 
@@ -101,5 +101,5 @@ Rein theoretisch können Gehörlose oder Menschen mit Hörbehinderung jede Ausbi
 [^14]: https://manimundo.de/
 [^15]: https://www.gehoerlosen-bund.de/faq/gehörlosigkeit
 [^16]: https://instagram.com/manimundo?igshid=YmMyMTA2M2Y=
-[^18]: https://www.azubify.de/ausbildung-trotz-hoerschaedigung-diese-moeglichkeiten-hast-du/
+[^17]: https://www.azubify.de/ausbildung-trotz-hoerschaedigung-diese-moeglichkeiten-hast-du/
 

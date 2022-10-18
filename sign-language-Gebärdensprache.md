@@ -10,7 +10,9 @@ Viele fragen sich oft, welche Hand Gebärdensprachler eigentlich benutzen, oft i
 
 ## Das Fingeralphabet 
 
-Auf dem Bild seht ihr das Finger Alphabet, diese Buchstaben werden benutzt, bei Abkürzungen und Namen. Das Finger Alphabet ist in vielen Ländern unterschiedlich wie zum Beispiel in Russland, da diese eine andere Schrift nutzen, dadurch gibt es Fremdsprachen. Die einzigen weltweit bekannten Buchstaben sind „I-L-Y“ also „I love you“, weil dieses als Gruß oder Solidaritätszeichen unter Gebärdensprachlern benutzt wird. Zum Fingeralphabet gehören auch die Zahl von 1-10, wie ihr hier auf dem Bild sehen könnt. Diese benutzen wir automatisch in unserem Alltag, zum Beispiel beim zählen im Englisch Unterricht.
+Auf dem Bild seht ihr das Finger Alphabet, diese Buchstaben werden benutzt, bei Abkürzungen und Namen. Das Finger Alphabet ist in vielen Ländern unterschiedlich wie zum Beispiel in Russland, da diese eine andere Schrift nutzen, dadurch gibt es Fremdsprachen. Die einzigen weltweit bekannten Buchstaben sind „I-L-Y“ also „I love you“, weil dieses als Gruß oder Solidaritätszeichen unter Gebärdensprachlern benutzt wird. Zum
+![IMG_2216](https://user-images.githubusercontent.com/112691694/196393788-33358e75-9a03-4d47-8287-72b9dfc2dd58.jpeg)
+ Fingeralphabet gehören auch die Zahl von 1-10, wie ihr hier auf dem Bild sehen könnt. Diese benutzen wir automatisch in unserem Alltag, zum Beispiel beim zählen im Englisch Unterricht.
 
 ## Die Gebärdenschrift
 

@@ -48,7 +48,7 @@ Die deutsche Gebärdensprache steht am Beginn einer neuen Wertschätzung und am 
 
 „Sehen Stadt“ hören ist die Serie mit den meisten Einblendung von Gebärdensprachdolmetschern. Aber viele Sender wie WDR, MDR, ARD, Tagesschau, NDR, online Plattformen wie „TV Butler“ und viele Kinderkanäle bieten Sendung mit Gebärdensprachdolmetschern im Internet an. Trotzdem können Menschen die unter Taubheit leiden auch Sendungen ohne Gebärdensprachdolmetschern gucken, da viele gebührenfinanzierte öffentlich-rechtliche Sender, Untertitel anbieten. Im Gegensatz zu den Privatsendern, die dies oft nicht tun. In den USA sind ganze hundert Prozent der Sender mit Untertiteln, in Großbritannien ebenso, in den Niederlanden 80% und in Deutschland weniger, da Deutschland ein sogenanntes „Entwicklungsland“ in diesem Thema ist.
 
-## Hand-Drauf
+## Hand-Drauf [^8] [^10] [^12]
 
 Hand drauf ist ein online Kanal der Themen und News für die #Deaf-Community auf Plattformen wie Instagram oder Facebook teilt. Alles auf dem Kanal ist ohne Ton und mit Gebärdensprache dargestellt. Das aktuelle Thema vom 7. Oktober 2022 ist die Drag Queen Victoria Hell, die Ihren speziellen Beruf mit Gebärdensprache vorstellt. Auf dem Kanal ist es sehr wichtig dass alles respektvoll und auf Augenhöhe dargestellt wird. Dieser Kanal arbeitet zusammen mit Funk. Zudem habe ich mir mal ein Interview von der Autorin Iris Meinhardt angehört, welche bei Hand-Drauf arbeitet. Sie meint, dass der Kanal öffentliche Perspektiven verändern will und die kulturelle sprachliche Minderheit verringern will. Außerdem sollen hörende Menschen von dem Kanal profitieren und größere Einblicke in die Welt der Gehörlosen bekommen. Sie geht außerdem auf das Thema Diskriminierung von Behinderten ein und zwar nämlich auf das sogenannte in Schubladen stecken. Sie nennt ein interessantes Beispiel nämlich Harry Potter: dort gibt es nämlich die Muggel- und die Zauberwelt Und wie wir alle wissen ist die Muggelwelt der Zauberwelt unterlegen, da die Muggel keine Zauberkräfte haben (Muggel sollen die Gehörlosen darstellen in dem Beispiel). 
 
@@ -86,5 +86,6 @@ Rein theoretisch können Gehörlose oder Menschen mit Hörbehinderung jede Ausbi
 [^4]: https://www.wissen.de/wie-funktioniert-gebaerdensprache
 [^6]: https://www.gehoerlosen-bund.de/faq/medien,%20tv,%20kommunikation
 [^8]: https://www.funk.net/channel/hand-drauf-12071
-[^10]: 
+[^10]: https://instagram.com/hand.drauf?igshid=YmMyMTA2M2Y=
+[^12]:
 

@@ -95,8 +95,11 @@ Rein theoretisch können Gehörlose oder Menschen mit Hörbehinderung jede Ausbi
 [^8]: https://www.funk.net/channel/hand-drauf-12071
 [^9]: https://www.yomma.de/was-ist-gebaerdensprache/
 [^10]: https://instagram.com/hand.drauf?igshid=YmMyMTA2M2Y=
+[^11]: https://www.geo.de/geolino/mensch/1854-rtkl-gebaerden-wie-gebaerdensprache-funktioniert
 [^12]: https://youtu.be/NaAdtD5IDxc
+[^13]: https://www.geo.de/geolino/mensch/1854-rtkl-gebaerden-wie-gebaerdensprache-funktioniert
 [^14]: https://manimundo.de/
+[^15]: https://www.gehoerlosen-bund.de/faq/gehörlosigkeit
 [^16]: https://instagram.com/manimundo?igshid=YmMyMTA2M2Y=
 [^18]: https://www.azubify.de/ausbildung-trotz-hoerschaedigung-diese-moeglichkeiten-hast-du/
 

@@ -44,7 +44,7 @@ Die deutsche Gebärdensprache steht am Beginn einer neuen Wertschätzung und am 
 
 # Medien im Bezug auf Gebärdensprache 
 
-## TV Sendungen mit Gebärdensprache 
+## TV Sendungen mit Gebärdensprache [^6]
 
 „Sehen Stadt“ hören ist die Serie mit den meisten Einblendung von Gebärdensprachdolmetschern. Aber viele Sender wie WDR, MDR, ARD, Tagesschau, NDR, online Plattformen wie „TV Butler“ und viele Kinderkanäle bieten Sendung mit Gebärdensprachdolmetschern im Internet an. Trotzdem können Menschen die unter Taubheit leiden auch Sendungen ohne Gebärdensprachdolmetschern gucken, da viele gebührenfinanzierte öffentlich-rechtliche Sender, Untertitel anbieten. Im Gegensatz zu den Privatsendern, die dies oft nicht tun. In den USA sind ganze hundert Prozent der Sender mit Untertiteln, in Großbritannien ebenso, in den Niederlanden 80% und in Deutschland weniger, da Deutschland ein sogenanntes „Entwicklungsland“ in diesem Thema ist.
 
@@ -84,5 +84,7 @@ Rein theoretisch können Gehörlose oder Menschen mit Hörbehinderung jede Ausbi
 
 [^2]: https://www.geo.de/geolino/mensch/1854-rtkl-gebaerden-wie-gebaerdensprache-funktioniert
 [^4]: https://www.wissen.de/wie-funktioniert-gebaerdensprache
-
+[^6]: https://www.gehoerlosen-bund.de/faq/medien,%20tv,%20kommunikation
+[^8]: https://www.funk.net/channel/hand-drauf-12071
+[^10]: 
 

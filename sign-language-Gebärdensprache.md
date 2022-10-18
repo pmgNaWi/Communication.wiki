@@ -85,11 +85,15 @@ Lippenlesen ist für die meisten Gehörlosen sehr anstrengen und braucht vollste
 Rein theoretisch können Gehörlose oder Menschen mit Hörbehinderung jede Ausbildung machen, natürlich kommt es trotzdem auf den Berufswunsch und die jeweiligen Ausbildungsbetriebe an. Hilfsagenturen bieten aber technische und persönliche Unterstützungsmöglichkeiten an. Technische Hilfsmittel sind optische Signalgeber oder Vibrationsmelder, aber unter bestimmten Voraussetzungen gibt es auch spezielle Dolmetscher oder Schulungen für das eigene Personal. Ansprechpartner dafür sind die regionalen Integrationsfachdienste oder das Team Reha/ SB der Agentur für Arbeit. Leider gibt es auch viele Betriebe die sich nicht für Gehörlose engagieren, obwohl hörbehinderte Azubis, beziehungsweise die jeweiligen Betriebe einen Anspruch auf Fördermittel haben. Diese Fördermittel kommen von der regionalen Agentur für Arbeit. Berufe für Gehörlose sind zum Beispiel Gebärdensprachdolmetscher, Mediengestalter und noch viele mehr. Außerdem gibt es die BBW‘s, diese sind Berufsbildungswerke für hörgeschädigte Menschen. Eins davon ist zum Beispiel das Berufsbildungswerk in Leipzig.
 
 # Quellen 
-
+[^1]:
 [^2]: https://www.geo.de/geolino/mensch/1854-rtkl-gebaerden-wie-gebaerdensprache-funktioniert
+[^3]:
 [^4]: https://www.wissen.de/wie-funktioniert-gebaerdensprache
+[^5]:
 [^6]: https://www.gehoerlosen-bund.de/faq/medien,%20tv,%20kommunikation
+[^7]:
 [^8]: https://www.funk.net/channel/hand-drauf-12071
+[^9]:
 [^10]: https://instagram.com/hand.drauf?igshid=YmMyMTA2M2Y=
 [^12]: https://youtu.be/NaAdtD5IDxc
 [^14]: https://manimundo.de/

@@ -2,7 +2,7 @@
 
 Die Gebärdensprache ist eine visuelle oder auch manuelle Sprache, d. h. es wird ein Ausdruck von manuellen und non manuellen Sprachmittleln übermittelt. Dabei werden viele Bewegungen des Körpers mit einbezogen, zum Beispiel die Blickrichtung, die Hände bringen oft auch die Mimik herüber, … . Allgemein wird die Gebärdensprache auch als bildhafte Sprache bezeichnet. Die deutsche Gebärdensprache ist eigenständig, d. h. sie ist nicht international wie manch andere, denn sie unterschiedet sich in der Grammatik und Linguistik. Das besonderste Element dieser Sprache ist das kommunizieren mit Händen/ Fingern. Es ist außerdem sehr bewundernswert das Alphabet (Fingeralphabet) anhand verschiedener Handformen darzustellen. Dieses Fingeralphabet dient dazu ein Wort zu buchstabieren, was keine spezielle Handbewegung vorweist, wie zum Beispiel Eigennamen, Fremdwörter oder unbekannte Begriffe. Voll annerkannt wurde die Sprache aber erst durch eine sprachwissenschaftliche Forschung in den 1960er. Es gibt weltweit rund 70 Millionen gehörlose Menschen, aber nicht alle können die Gebärdensprache. Die Gebärdensprache ist nicht international, d. h. jede Gebärdensprache aus einem anderen Land ist individuell. In der Deutschland sind ca. 300.000 Menschen an der Gehörlosigkeit erkrankt und die Sprache wurde in Deutschland 2002 als vollwertige Sprache anerkannt. Es gibt natürlich auch verschiedene Gebärdendialekte, wie sie auch bei uns in der deutschen Sprache bestehen. Diese Sprache wird von Gehörlosen und stark schwerhörigen Menschen genutzt. Diese Sprache schafft für erkrankte Menschen die Voraussetzung für eine normale Kommunikation über komplizierte Sachverhalte, Gedanken, Emotionen, … .
 
-# Funktion der Gebärdensprache 
+# Funktion der Gebärdensprache [^2] [^4]
 
 ## Allgemeine Fakten
 
@@ -79,5 +79,10 @@ Lippenlesen ist für die meisten Gehörlosen sehr anstrengen und braucht vollste
 # Berufliche Bildung mit Gebärdensprache 
 
 Rein theoretisch können Gehörlose oder Menschen mit Hörbehinderung jede Ausbildung machen, natürlich kommt es trotzdem auf den Berufswunsch und die jeweiligen Ausbildungsbetriebe an. Hilfsagenturen bieten aber technische und persönliche Unterstützungsmöglichkeiten an. Technische Hilfsmittel sind optische Signalgeber oder Vibrationsmelder, aber unter bestimmten Voraussetzungen gibt es auch spezielle Dolmetscher oder Schulungen für das eigene Personal. Ansprechpartner dafür sind die regionalen Integrationsfachdienste oder das Team Reha/ SB der Agentur für Arbeit. Leider gibt es auch viele Betriebe die sich nicht für Gehörlose engagieren, obwohl hörbehinderte Azubis, beziehungsweise die jeweiligen Betriebe einen Anspruch auf Fördermittel haben. Diese Fördermittel kommen von der regionalen Agentur für Arbeit. Berufe für Gehörlose sind zum Beispiel Gebärdensprachdolmetscher, Mediengestalter und noch viele mehr. Außerdem gibt es die BBW‘s, diese sind Berufsbildungswerke für hörgeschädigte Menschen. Eins davon ist zum Beispiel das Berufsbildungswerk in Leipzig.
+
+# Quellen 
+
+[^2]: https://www.geo.de/geolino/mensch/1854-rtkl-gebaerden-wie-gebaerdensprache-funktioniert
+[^4]: https://www.wissen.de/wie-funktioniert-gebaerdensprache
 
 

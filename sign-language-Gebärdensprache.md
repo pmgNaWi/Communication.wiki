@@ -1,4 +1,4 @@
-# Allgemeine Merkmale [1^] [^3] [^5]
+# Allgemeine Merkmale [^1] [^3] [^5]
 
 Die Gebärdensprache ist eine visuelle oder auch manuelle Sprache, d. h. es wird ein Ausdruck von manuellen und non manuellen Sprachmittleln übermittelt. Dabei werden viele Bewegungen des Körpers mit einbezogen, zum Beispiel die Blickrichtung, die Hände bringen oft auch die Mimik herüber, … . Allgemein wird die Gebärdensprache auch als bildhafte Sprache bezeichnet. Die deutsche Gebärdensprache ist eigenständig, d. h. sie ist nicht international wie manch andere, denn sie unterschiedet sich in der Grammatik und Linguistik. Das besonderste Element dieser Sprache ist das kommunizieren mit Händen/ Fingern. Es ist außerdem sehr bewundernswert das Alphabet (Fingeralphabet) anhand verschiedener Handformen darzustellen. Dieses Fingeralphabet dient dazu ein Wort zu buchstabieren, was keine spezielle Handbewegung vorweist, wie zum Beispiel Eigennamen, Fremdwörter oder unbekannte Begriffe. Voll annerkannt wurde die Sprache aber erst durch eine sprachwissenschaftliche Forschung in den 1960er. Es gibt weltweit rund 70 Millionen gehörlose Menschen, aber nicht alle können die Gebärdensprache. Die Gebärdensprache ist nicht international, d. h. jede Gebärdensprache aus einem anderen Land ist individuell. In der Deutschland sind ca. 300.000 Menschen an der Gehörlosigkeit erkrankt und die Sprache wurde in Deutschland 2002 als vollwertige Sprache anerkannt. Es gibt natürlich auch verschiedene Gebärdendialekte, wie sie auch bei uns in der deutschen Sprache bestehen. Diese Sprache wird von Gehörlosen und stark schwerhörigen Menschen genutzt. Diese Sprache schafft für erkrankte Menschen die Voraussetzung für eine normale Kommunikation über komplizierte Sachverhalte, Gedanken, Emotionen, … .
 
@@ -60,9 +60,9 @@ Hand drauf ist ein online Kanal der Themen und News für die #Deaf-Community auf
 
 Manimundo ist ebenfalls ein online Kanal der ohne Ton und mit Gebärdensprache geführt wird. Auf dem Kanal geht es hauptsächlich um das Gebärdensprache lernen. Das lernen erfolgt  zum Beispiel mit Online-Lernkarten oder der „Gebärde der Woche“, wo speziell eine Gebärde dargestellt und erklärt wird. Außerdem gibt es dort das Format „Schon gewusst?“. Damit wollen Sie den hörenden Menschen einfache, kleine aber trotzdem interessante Fakten rund um die Gebärdensprache beibringen. Dieser Kanal ist ebenfalls auf der Plattform Instagram aber, sie bieten auch Online- und Vorortkurse an, die wiederum Geld kosten.
 
-# Schwierigkeiten im Leben Gehörloser [^11]
+# Schwierigkeiten im Leben Gehörloser 
 
-## Fragestellung: Wie hören Gehörlose das Telefon oder ihre Haustürklingel eigentlich?
+## Fragestellung: Wie hören Gehörlose das Telefon oder ihre Haustürklingel eigentlich? [^11]
 
 Es gibt super teure Hightech-Klingeln, die in jedem Raum ein Lichtsignal abgeben, dies ist auch bei einem neumodisch gebauten Wecker vorhanden. Bei einem Telefon ist es etwas schwieriger, es gibt Schreibtelefone, aber auch Bildtelefone, aber nicht jeder hat eins im Besitz. Neue Techniken wie Skype erleichtern ihnen das Leben, aber dazu ist ein Gebärdendolmetscher benötigt. Beim Fernsehen ist es nicht so schwierig, denn es gibt viele Sendungen die übersetzt werden oder einen Untertitel vorweisen. Außerdem gibt es Signalanlagen, die akustische Geräusche in Licht- oder Vibrationsignale umwandeln. Die Gehörlosen unterscheiden je nach Signal quelle in Blinkzeichen bzw. Vibrationsrhytmen. Diese Lichtsignalanlagen werden über Steckdosen angeschlossen.
 

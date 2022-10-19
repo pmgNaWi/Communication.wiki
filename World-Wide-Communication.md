@@ -20,3 +20,5 @@ Amerika kurbelte den Weg zur Weltsprache auch noch mal an, in dem sie Englisch a
 Filme, Medien, oder auch Musik haben ebenfalls dazu beigetragen. Ein weitere Grund ist, dass man Englisch leicht lernen kann. 
 Auch im Deutschen finden sich mittlerweile viele englische Wörter, wie zum Beispiel _T-Shirt, cool, nice,_ oder auch _Smartphone_.
 Bevor Englisch die Weltsprache war, war Französisch die Weltsprache. Frankreich hatte viele Kolonien. _(2) (3)_
+
+### Was für Arten der Kommunikation gibt es?

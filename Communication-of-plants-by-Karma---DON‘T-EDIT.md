@@ -15,7 +15,7 @@ Nicht nur wir Menschen, auch Pflanzen kommunizieren untereinander. Doch gibt es 
 
 Auch wenn man es im ersten Moment beim Spaziergang durch den Wald nicht unbedingt mitbekommt, auch Pflanzen (ich fokussiere mich in meinem Beitrag hauptsächlich auf Bäume) betreiben eine rege Kommunikation, welche teilweise erstaunliche Ähnlichkeiten zu denen der Menschen aufweist. Auch wenn es in der Forstwirtschaft oft anders gepredigt wird, herrscht bei Bäumen (innerhalb einer Art) selten ein starker Konkurrenzkampf (wenn sie in natürlichen Wäldern wachsen) nach dem Prinzip: nur der Stärkste überlebt. Dies hat einen ganz simplen Grund: Bäume sind als Einzelgänger viel empfindlicher. Das gilt nicht nur für den Schädlingsbefall, sondern beginnt schon bei der Anpassung an abiotische Faktoren, welche z.T. großen Schaden anrichten können. Wenn z.B. ein starker Wind kommt, so kann er einzeln stehende Bäume viel leichter umreißen als einen ganzen Wald, in welchem er durch viele Bäume ausgebremst wird. Aber wie unterstützen Bäume sich noch gegenseitig?  
 I. Was nicht nur unsere Ohren nicht wahrnehmen
-Ein Großteil der Kommunikation findet tatsächlich über die Wurzeln der Pflanzen statt, wobei diese durchaus unterscheiden können, welche davon zu ihren Artgenossen genossen gehören und welche nicht [^1]
+Ein Großteil der Kommunikation findet tatsächlich über die Wurzeln der Pflanzen statt, wobei diese durchaus unterscheiden können, welche davon zu ihren Artgenossen genossen gehören und welche nicht.[^1]
 **Fazit**
 [^1]: Das geheime Leben der Bäume
  # BTW different sorts and environment- Katie

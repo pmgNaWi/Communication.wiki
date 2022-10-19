@@ -28,7 +28,7 @@ Allgemein gibt es vier Arten um zu kommunizieren.
 Unter verbaler Kommunikation versteht man die Kommunikation mit Worten. Man verständigt sich sprachlich.![](https://hub.hslu.ch/business-psychology/wp-content/uploads/sites/21/2020/12/pexels-zen-chung-5537578.jpg)
 
 **Schriftliche Kommunikation:**
-Bei der schriftlichen Kommunikation kommuniziert man mit geschriebenen Worten. 
+Bei der schriftlichen Kommunikation kommuniziert man mit geschriebenen Worten. ![](https://srv3.imgcdnhost.com/original/2018/34/4825600057336946787143225-329930.jpg)
 
 **Nonverbale Kommunikation:**
 Bei der Nonverbalen Kommunikation handelt es um die Kommunikation ohne Wörtern, sondern mit Zeichensprache oder Mimik. 

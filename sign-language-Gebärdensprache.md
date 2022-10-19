@@ -21,6 +21,9 @@ Auf dem Bild seht ihr das Finger Alphabet, diese Buchstaben werden benutzt, bei 
 
 ## Die Gebärdenschrift
 
+![CBE5032F-3EF6-45BB-9EC5-F1739F1AAC3C](https://user-images.githubusercontent.com/112691694/196621966-b61f44f0-a7eb-40a6-b751-8ab92aa0dd6e.png)
+
+
 Das Schriftsystem der Gebärdensprache besteht aus leicht verständlich visuellen Symbolen, wie etwa Handformen, Bewegungen, Ausführungsstellen und verschiedenen mimischen Ausdrücken. Der größte Vorteil ist dadurch die Lesbarkeit.
 
 ## Grammatik in der Gebärdensprache 

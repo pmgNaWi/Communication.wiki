@@ -33,6 +33,7 @@ Bei der schriftlichen Kommunikation kommuniziert man mit geschriebenen Worten.
 
 **Nonverbale Kommunikation:**
 Bei der Nonverbalen Kommunikation handelt es um die Kommunikation ohne Wörtern, sondern mit Zeichensprache oder Mimik. 
+****![Mimik](https://karrierebibel.de/wp-content/uploads/2016/11/Mimik-Gesichtsausdruck-Koerpersprache-Kommunikation.jpg)****
 
 **Visuelle Kommunikation:**
 Bei der visuellen Kommunikation kommuniziert man visuell, also Information werden visuell übermittelt, durch zum Beispiel Bilder. 

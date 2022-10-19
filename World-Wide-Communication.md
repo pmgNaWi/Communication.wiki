@@ -22,3 +22,7 @@ Auch im Deutschen finden sich mittlerweile viele englische Wörter, wie zum Beis
 Bevor Englisch die Weltsprache war, war Französisch die Weltsprache. Frankreich hatte viele Kolonien. _(2) (3)_
 
 ### Was für Arten der Kommunikation gibt es?
+Allgemein gibt es vier Arten um zu kommunizieren.
+
+**Verbale Kommunikation**: 
+Unter verbaler Kommunikation versteht man die Kommunikation mit Worten. Also eben die verbale Kommunikation.

@@ -25,7 +25,7 @@ Bevor Englisch die Weltsprache war, war Französisch die Weltsprache. Frankreich
 Allgemein gibt es vier Arten um zu kommunizieren.
 
 **Verbale Kommunikation**: 
-Unter verbaler Kommunikation versteht man die Kommunikation mit Worten. Man verständigt sich sprachlich.![](https://hub.hslu.ch/business-psychology/wp-content/uploads/sites/21/2020/12/pexels-zen-chung-5537578.jpg)
+Unter verbaler Kommunikation versteht man die Kommunikation mit Worten. Man verständigt sich sprachlich.
 
 **Schriftliche Kommunikation:**
 Bei der schriftlichen Kommunikation kommuniziert man mit geschriebenen Worten. 
@@ -37,4 +37,6 @@ Bei der Nonverbalen Kommunikation handelt es um die Kommunikation ohne Wörtern,
 
 **Visuelle Kommunikation:**
 Bei der visuellen Kommunikation kommuniziert man visuell, also Information werden visuell übermittelt, durch zum Beispiel Bilder. 
+![](https://hub.hslu.ch/business-psychology/wp-content/uploads/sites/21/2020/12/pexels-zen-chung-5537578.jpg)
+
 

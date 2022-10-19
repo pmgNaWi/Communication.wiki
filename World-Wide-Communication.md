@@ -26,6 +26,7 @@ Allgemein gibt es vier Arten um zu kommunizieren.
 
 **Verbale Kommunikation**: 
 Unter verbaler Kommunikation versteht man die Kommunikation mit Worten. Man verständigt sich sprachlich.
+![](https://www.ionos.de/startupguide/fileadmin/StartupGuide/Teaser/MVP_t.jpg)
 
 **Schriftliche Kommunikation:**
 Bei der schriftlichen Kommunikation kommuniziert man mit geschriebenen Worten. 

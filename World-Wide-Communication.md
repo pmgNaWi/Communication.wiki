@@ -38,5 +38,6 @@ Bei der Nonverbalen Kommunikation handelt es um die Kommunikation ohne Wörtern,
 
 **Visuelle Kommunikation:**
 Bei der visuellen Kommunikation kommuniziert man visuell, also Information werden visuell übermittelt, durch zum Beispiel Bilder. 
-![](https://www.google.de/url?sa=i&url=https%3A%2F%2Fde.wikipedia.org%2Fwiki%2FVisuelle_Kommunikation&psig=AOvVaw2pp9MwS1Q9gMODSile86QB&ust=1666290072939000&source=images&cd=vfe&ved=0CAoQjRxqFwoTCNi2k7P07PoCFQAAAAAdAAAAABAD)
+![](https://upload.wikimedia.org/wikipedia/commons/7/7f/%28Visuelle_Kommunikation%29_Schrittfahren%2C_Spielende_Kinder_%282%29.jpg)
+
 

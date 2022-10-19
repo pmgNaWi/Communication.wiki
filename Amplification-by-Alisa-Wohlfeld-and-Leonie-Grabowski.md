@@ -51,7 +51,12 @@ And if you want to know more about semiconductors, you can read the short chapte
 ![Schaltkreise mit Transistor](http://www.generalatomic.com/teil1/abb22.gif)
 
 # semiconductor
-you can read [this](http://www.generalatomic.com/teil1/B-IV.html) (in German) to know more about semiconductor diodes.
+
+A semiconductor works basically with the known electron exchange (negative flows to positive, positive electrons to negative). The semiconductor diode is always p-semiconductor (positive) or n-semiconductor (negative). They never change. The electrons flow in the respective directions, depending on how the connections are polarized. When the charge carrier are meeting, the barrier layer reduces (—> forward direction). If the charge carrier don’t meet (with polarity reversal) the electrons are flowing from the barrier layer and the resistance increases (—> blocking direction).
+ 
+> Halbleiter funktionieren grundsätzlich über den allseits bekannten Elektronenaustausch (negative Ladungen bewegen sich zur positiv geladenen Diode und andersherum). Die Halbleiterdioden eines Transistors sind immer entweder p-Halbleiter (positiv) oder n-Halbleiter (negativ). Die verändern ihre Polung nicht. Je nach dem wie die Anschlüsse der Energiequelle gepolt sind, werden die Ladungen in die jeweiligen Richtungen geleitet (negativ zu positiv, positiv zu negativ). Treffen die Ladungsträger zusammen, so vermindert sich die Sperrschicht zwischen den Halbleitern (-> Durchlassrichtung). Treffen die Ladungsträger nicht an der Sperrschicht aufeinander (bei Umpolung), so werden die Ladungsträger von der Sperrschicht weggetrieben und der Widerstand wird größer (—> Sperrrichtung). 
+
+You can read [this](http://www.generalatomic.com/teil1/B-IV.html) (in German) to know more about semiconductor diodes.
 
 > Auf [dieser](http://www.generalatomic.com/teil1/B-IV.html) Seite (auf deutsch) wird die Funktionsweise von Halbleiterdioden näher erklärt.  
 # the use of amplification 

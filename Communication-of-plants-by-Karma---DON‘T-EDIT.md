@@ -17,8 +17,7 @@ Auch wenn man es im ersten Moment beim Spaziergang durch den Wald nicht unbeding
 
 **I. Was nicht nur unsere Ohren nicht wahrnehmen**
 
-Ein Großteil der Kommunikation findet tatsächlich über die Wurzeln der Pflanzen statt, wobei diese durchaus unterscheiden können, welche davon zu ihren Artgenossen genossen gehören und welche nicht. 
-
+Ein Großteil der Kommunikation findet tatsächlich über die Wurzeln der Pflanzen statt, wobei diese durchaus unterscheiden können, welche davon zu ihren Artgenossen genossen gehören und welche nicht. Mit den Wurzeln können sie nicht nur elektrische Signale mit einer ungefähren Geschwindigkeit von 1 cm/s versenden (ähnlich wie tierische Nervenzellen, allerdings viel langsamer und nicht nur innerhalb einer Pflanze; Pilze dienen hier als Bechleuniger, auch ein Grund für Symbiose), sondern auch Schallwellen, welche durch Knacken der Wurzeln verursacht wird. Dies wurde an Getreide im Labor ausprobiert und dabei Frequenzen von bis zu 220 Hertz gemessen (als Vergleich: Frauenstimme ca. 200 Hertz). Man könnte natürlich behaupten, dass dieses Knacken nicht zwingend eine Form der Kommunikation sein muss, jedoch reagierten in besagtem Versuch die Wurzeln der anderen Pflanzen (derselben Art) auf das Knacken.  
 **Fazit**
 
 [^1]: Das geheime Leben der Bäume

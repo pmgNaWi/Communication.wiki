@@ -51,8 +51,9 @@ And if you want to know more about semiconductors, you can read the short chapte
 ![Schaltkreise mit Transistor](http://www.generalatomic.com/teil1/abb22.gif)
 
 # semiconductor
+you can read [this](http://www.generalatomic.com/teil1/B-IV.html) (in German) to know more about semiconductor diodes.
 
-
+> Auf [dieser](http://www.generalatomic.com/teil1/B-IV.html) Seite (auf deutsch) wird die Funktionsweise von Halbleiterdioden näher erklärt.  
 # the use of amplification 
 
 # sources

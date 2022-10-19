@@ -26,7 +26,7 @@ Allgemein gibt es vier Arten um zu kommunizieren.
 
 **Verbale Kommunikation**: 
 Unter verbaler Kommunikation versteht man die Kommunikation mit Worten. Man verständigt sich sprachlich.
-![verbale Kommunikation ](https://www.google.com/url?sa=i&url=https%3A%2F%2Fhub.hslu.ch%2Fbusiness-psychology%2Fgestik-mimik%2F&psig=AOvVaw2uZijKQgukM-T7tSG2wAxD&ust=1666257505523000&source=images&cd=vfe&ved=2ahUKEwji44SH--v6AhUV_4UKHTslBm4Qr4kDegUIARD4AQ)
+(https://www.google.com/url?sa=i&url=https%3A%2F%2Fhub.hslu.ch%2Fbusiness-psychology%2Fgestik-mimik%2F&psig=AOvVaw2uZijKQgukM-T7tSG2wAxD&ust=1666257505523000&source=images&cd=vfe&ved=2ahUKEwji44SH--v6AhUV_4UKHTslBm4Qr4kDegUIARD4AQ)
 
 **Schriftliche Kommunikation:**
 Bei der schriftlichen Kommunikation kommuniziert man mit geschriebenen Worten. 

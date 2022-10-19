@@ -27,5 +27,7 @@ Ein Großteil der Kommunikation findet tatsächlich über die Wurzeln der Pflanz
 
 [WDR Plants communication](https://www1.wdr.de/wissen/natur/pflanzen-kommunikation-wurzeln-100.html)
 
+![Probebild](
+![image](https://user-images.githubusercontent.com/112691719/196631969-f4fff091-7582-430c-b1fa-9a9e4389f225.jpeg)
 
 

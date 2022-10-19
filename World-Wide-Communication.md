@@ -1,5 +1,5 @@
-# Einleitung 
-Weltweit muss, oder kann man sich verständigen. Aber wie?
+# Einleitung  
+Weltweit muss, oder kann man sich verständigen. Aber wie? Das haben wir uns auch gefragt und möchten folgende Fragen in diesem Wiki klären:
 
 1. Welche Sprachen werden am meisten gesprochen?
 2. Was ist die Weltsprache und warum?

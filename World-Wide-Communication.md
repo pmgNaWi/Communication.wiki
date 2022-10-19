@@ -38,6 +38,5 @@ Bei der Nonverbalen Kommunikation handelt es um die Kommunikation ohne Wörtern,
 
 **Visuelle Kommunikation:**
 Bei der visuellen Kommunikation kommuniziert man visuell, also Information werden visuell übermittelt, durch zum Beispiel Bilder. 
-![](https://hub.hslu.ch/business-psychology/wp-content/uploads/sites/21/2020/12/pexels-zen-chung-5537578.jpg)
-
+![](https://www.google.de/url?sa=i&url=https%3A%2F%2Fde.wikipedia.org%2Fwiki%2FVisuelle_Kommunikation&psig=AOvVaw2pp9MwS1Q9gMODSile86QB&ust=1666290072939000&source=images&cd=vfe&ved=0CAoQjRxqFwoTCNi2k7P07PoCFQAAAAAdAAAAABAD)
 

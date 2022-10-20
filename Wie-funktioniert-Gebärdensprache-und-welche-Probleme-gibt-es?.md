@@ -1,6 +1,6 @@
 # Einleitung 
 
-Liebe Klassenkameraden und sehr geehrter Herr Knierim. In diesem Blogbeitrag beschäftigen wir uns teilweise mit dem Leben und Problemen der Gehörlosen Menschen. Wir fanden dieses Thema sehr interessant, da das Thema weltweit sehr bekannt ist und es sehr viele Menschen betrifft. Außerdem kennen wir Menschen mit dieser Beeinträchtigung und wollten versuchen den Alltag von diesen Menschen zu verstehen.
+Liebe Klassenkameraden und sehr geehrter Herr Knierim. In diesem Blogbeitrag beschäftigen wir uns teilweise mit dem Leben und Problemen der Gehörlosen Menschen. Wir fanden dieses Thema sehr interessant, da das Thema weltweit sehr bekannt ist und es sehr viele Menschen betrifft. Außerdem kennen wir Menschen mit dieser Beeinträchtigung und wollten versuchen, den Alltag von diesen Menschen zu verstehen.
 
 # Allgemeine Merkmale [^1] [^3] [^5]
 

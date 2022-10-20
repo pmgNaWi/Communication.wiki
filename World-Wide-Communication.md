@@ -63,6 +63,7 @@ Quellen:
 * _(3)_ 
 https://rp-online.de/schulprojekte/lesepass/warum-englisch-die-weltsprache-ist_aid-20334079 (letzter Aufruf: 29.09.2022)
 * _(4)_
-* _(5)_
+* _(5)_ 
+(https://srv3.imgcdnhost.com/original/2018/34/4825600057336946787143225-329930.jpg) (letzter Aufruf: 29.09.2022)
 * _(6)_ (https://karrierebibel.de/wp-content/uploads/2016/11/Mimik-Gesichtsausdruck-Koerpersprache-Kommunikation.jpg) (letzter Aufruf: 29.09.2022)
 

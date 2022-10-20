@@ -63,6 +63,7 @@ Quellen:
 * _(3)_ 
 https://rp-online.de/schulprojekte/lesepass/warum-englisch-die-weltsprache-ist_aid-20334079 (letzter Aufruf: 29.09.2022)
 * _(4)_
+https://www.ionos.de/startupguide/fileadmin/StartupGuide/Teaser/MVP_t.jpg (letzter Aufruf: 29.10.2022])
 * _(5)_ 
 https://srv3.imgcdnhost.com/original/2018/34/4825600057336946787143225-329930.jpg (letzter Aufruf: 29.09.2022)
 * _(6)_ 

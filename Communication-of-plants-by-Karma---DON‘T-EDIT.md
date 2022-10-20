@@ -39,8 +39,10 @@ Laubbäume stimmen sich über die Blütejahre ab, d.h. sie tragen nur alle paar 
 
 **IV. Alte und junge Bäume**
 
+Ist ein Samen erfolgreich angegangen und ein neuer kleiner Baum daraus entstanden, beginnt die Zeit der Unterstützung und Erziehung durch große und ältere Bäume. Einerseits entziehen sie ihnen bewusst Sonnenlicht, damit sie nicht zu schnell wachsen, dafür aber stabiler werden können. Andererseits versorgen sie die Kleinen mit Nährstoffen und ganz alte Bäume (mind. 500 Jahre, welche Moos auf ihren Ästen wachsen haben, auf denen sich wiederum Blaualgen ansammeln können, welche Stickstoff so umwandeln können, dass er als Dünger dient) versorgen auch jüngere Bäume mit diesem Dünger, wenn es regnet und er so auf den Boden kommt.    
 
 **V. Rivalitäten zwischen verschiedenen Arten**
+
 
 
 

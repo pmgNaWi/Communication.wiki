@@ -37,6 +37,9 @@ Zu diesem Thema möchte ich mit einer kurzen Erzählung einsteigen: Ende des 20.
 
 Laubbäume stimmen sich über die Blütejahre ab, d.h. sie tragen nur alle paar Jahre Blüten, dafür aber alle gleichzeitig. Das ist ein Schutz vor Waldtieren, welche sonst viele Samen fressen würden und die Vermehrung extrem schmälern würden. Indem die Bäume nicht jedes Jahr tragen, reduzieren sich in diesen Jahren die Artbestände, da sie nicht so viel nährstoffreiche Nahrung finden und können dann in den Blütenjahren nicht ganz so viel Schaden anrichten, da sie ja weniger sind.
 
+![image](https://user-images.githubusercontent.com/112691719/197044029-11ed3c6d-419a-4c43-ba4d-986647186968.jpeg)
+
+
 **IV. Alte und junge Bäume**
 
 Ist ein Samen erfolgreich angegangen und ein neuer kleiner Baum daraus entstanden, beginnt die Zeit der Unterstützung und Erziehung durch große und ältere Bäume. Einerseits entziehen sie ihnen bewusst Sonnenlicht, damit sie nicht zu schnell wachsen, dafür aber stabiler werden können. Andererseits versorgen sie die Kleinen mit Nährstoffen und ganz alte Bäume (mind. 500 Jahre, welche Moos auf ihren Ästen wachsen haben, auf denen sich wiederum Blaualgen ansammeln können, welche Stickstoff so umwandeln können, dass er als Dünger dient) versorgen auch jüngere Bäume mit diesem Dünger, wenn es regnet und er so auf den Boden kommt.    

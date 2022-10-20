@@ -12,7 +12,7 @@ Dicht gefolgt kommt Mandarin Chinesisch mit 1,1 Milliarden Sprechern, wovon aber
 Auf dem dritten Platz kommt Hindi mit 602,2 Millionen Sprechern. Zum Vergleich: Deutsch sprechen 134,6 Millionen Menschen. _(1) (2)_
 
 ### Was ist die Weltsprache und warum?
-Wie wahrscheinlich allen bekannt ist Englisch die Weltsprache. Englisch sprechen wie oben schon genannt 1,5 Milliarden Menschen.
+Wie wahrscheinlich allen bekannt, ist Englisch die Weltsprache. Englisch sprechen wie oben schon genannt 1,5 Milliarden Menschen.
 Aber auch schon bevor Englisch die meist gesprochene Sprache der Welt war, war Englisch schon die Weltsprache.
 Die Engländer haben schon um 1500 angefangen auf den Weltmeeren zu segeln und fremde Länder zu erobern.
 So standen im 19. Jahrhundert viele Länder, wie zum Beispiel Australien, Neuseeland und Länder von Nordamerika und Afrika unter der Herrschaft der Engländer. In einigen dieser Länder hat sich Englisch als Hauptsprache durchgesetzt und wird dort immer noch gesprochen.

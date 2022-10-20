@@ -70,3 +70,5 @@ https://srv3.imgcdnhost.com/original/2018/34/4825600057336946787143225-329930.jp
 https://karrierebibel.de/wp-content/uploads/2016/11/Mimik-Gesichtsausdruck-Koerpersprache-Kommunikation.jpg (letzter Aufruf: 29.09.2022
 * _(7)_
 https://de.wikipedia.org/wiki/Datei:(Visuelle_Kommunikation)_Schrittfahren,_Spielende_Kinder_(2).jpg (letzter Aufruf: 29.09.2022)
+* _(8)_ 
+https://www.ardalpha.de/wissen/geschichte/historische-persoenlichkeiten/samuel-morse-morseapparat-telegrafie-erfindung-100.html (letzter Aufruf: 20.10.2022)

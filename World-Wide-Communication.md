@@ -67,5 +67,6 @@ https://www.ionos.de/startupguide/fileadmin/StartupGuide/Teaser/MVP_t.jpg (letzt
 * _(5)_ 
 https://srv3.imgcdnhost.com/original/2018/34/4825600057336946787143225-329930.jpg (letzter Aufruf: 29.09.2022)
 * _(6)_ 
-https://karrierebibel.de/wp-content/uploads/2016/11/Mimik-Gesichtsausdruck-Koerpersprache-Kommunikation.jpg) (letzter Aufruf: 29.09.2022
-
+https://karrierebibel.de/wp-content/uploads/2016/11/Mimik-Gesichtsausdruck-Koerpersprache-Kommunikation.jpg (letzter Aufruf: 29.09.2022
+* _(7)_
+https://de.wikipedia.org/wiki/Datei:(Visuelle_Kommunikation)_Schrittfahren,_Spielende_Kinder_(2).jpg (letzter Aufruf: 29.09.2022)

@@ -32,8 +32,10 @@ In den Blättern der Pflanze gibt es die Stomata, eine Spaltöffnung, die der 
 3.System: Wie registriert es die Pflanze überhaupt, wenn sie verletzt wird? Über hydraulische Signale, diese tragen ebenfalls der Nachrichtenübertragung bei. Reißt man einer Pflanze ein Blatt oder eine Blüte raus, werden Signale ausgesendet und es tritt Saft aus der geschädigten Stelle aus. Wird Gewebe geschädigt und das hydraulische System gestört, werden Signale an die Pflanze übertragen und dieser wird damit signalisiert, dass sie Wasser verliert. Dabei reagiert sie mit einer Heilung, indem sie Narben bildet.
 Zusammengefasst lässt sich entnehmen, dass sich die Intelligenz bei Pflanzen also nicht wie beim Menschen in einem Gehirn befindet, sondern im ganzen Organismus verteilt ist und alle drei internen Signalsysteme komplementär arbeiten und Informationen über große und kleine Distanzen transportieren , um die Pflanze am Leben zu erhalten.
 
-  - Nährstoffaustausch
-  - Warnung vor Gefahren
+[Intelligenz der Pflanzen](https://www.lem.lu/pdf/memoires/201920/COLBACH, %20Emma_(2CC)_Die%20Intelligenz%20der%20Pflanzen.pdf)
+
+[Lernhelfer- Bestandteile der Pflanze](https://www.lernhelfer.de/schuelerlexikon/biologie-abitur/ artikel/bestandteile-der-pflanze-zum-stofftransport)
+  
 
 [WDR Plants communication](https://www1.wdr.de/wissen/natur/pflanzen-kommunikation-wurzeln-100.html)
 

@@ -54,3 +54,4 @@ Das Internet hat alles noch mal geändert. Man kann E-Mails schreiben, eine Nach
 Über Social Media kann man Fotos und Nachrichten verbreiten und lesen aus aller Welt. Man kann an Fotos aus dem Alltag verschiedener Leute sehen (reale Momente, sowie gestellte Momente).
 Heutzutage ist es normal, wenn man sich an den PC setzt und mit Freunden, die teilweise mehrere Kilometer entfernt sind redet und gemeinsam Videos schaut und spielt, oder gar Videoanrufe durchführt.
 
+Quellen:

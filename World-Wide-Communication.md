@@ -26,19 +26,19 @@ Allgemein gibt es vier Arten um zu kommunizieren.
 
 **Verbale Kommunikation**: 
 Unter verbaler Kommunikation versteht man die Kommunikation mit Worten. Man verständigt sich sprachlich.
-![](https://www.ionos.de/startupguide/fileadmin/StartupGuide/Teaser/MVP_t.jpg)
+![](https://www.ionos.de/startupguide/fileadmin/StartupGuide/Teaser/MVP_t.jpg) _(4)_
 
 **Schriftliche Kommunikation:**
 Bei der schriftlichen Kommunikation kommuniziert man mit geschriebenen Worten. 
-![](https://srv3.imgcdnhost.com/original/2018/34/4825600057336946787143225-329930.jpg)
+![](https://srv3.imgcdnhost.com/original/2018/34/4825600057336946787143225-329930.jpg)_(5)_
 
 **Nonverbale Kommunikation:**
 Bei der Nonverbalen Kommunikation handelt es um die Kommunikation ohne Wörtern, sondern mit Zeichensprache oder Mimik. 
-****![Mimik](https://karrierebibel.de/wp-content/uploads/2016/11/Mimik-Gesichtsausdruck-Koerpersprache-Kommunikation.jpg)****
+****![Mimik](https://karrierebibel.de/wp-content/uploads/2016/11/Mimik-Gesichtsausdruck-Koerpersprache-Kommunikation.jpg) _(6)_
 
 **Visuelle Kommunikation:**
 Bei der visuellen Kommunikation kommuniziert man visuell, also Information werden visuell übermittelt, durch zum Beispiel Bilder. 
-![](https://upload.wikimedia.org/wikipedia/commons/7/7f/%28Visuelle_Kommunikation%29_Schrittfahren%2C_Spielende_Kinder_%282%29.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/7/7f/%28Visuelle_Kommunikation%29_Schrittfahren%2C_Spielende_Kinder_%282%29.jpg) _(7)_
 
 
 ### Wie kann man mit Menschen die weiter weg sind kommunizieren?
@@ -52,9 +52,9 @@ Mit Erfindungen des Autos wurden die Briefe mit Autos verteilt, da dies viel sch
 Später kamen noch Telefax dazu und SMS.
 Das Internet hat alles noch mal geändert. Man kann E-Mails schreiben, eine Nachricht über WhatsApp, Videoanrufe und natürlich Social Media.
 Über Social Media kann man Fotos und Nachrichten verbreiten und lesen aus aller Welt. Man kann an Fotos aus dem Alltag verschiedener Leute sehen (reale Momente, sowie gestellte Momente).
-Heutzutage ist es normal, wenn man sich an den PC setzt und mit Freunden, die teilweise mehrere Kilometer entfernt sind redet und gemeinsam Videos schaut und spielt, oder gar Videoanrufe durchführt.
+Heutzutage ist es normal, wenn man sich an den PC setzt und mit Freunden, die teilweise mehrere Kilometer entfernt sind redet und gemeinsam Videos schaut, spielt, oder gar Videoanrufe durchführt.
 
-* Quellen:
+Quellen:
 
 * _(1)_ 
  https://www.ethnologue.com/guides/ethnologue200 (letzter Aufruf: 29.09.2022)
@@ -62,3 +62,4 @@ Heutzutage ist es normal, wenn man sich an den PC setzt und mit Freunden, die te
  https://www.br.de/kinder/englisch-wie-die-englische-sprache-zur-weltsprache-wurde-kinder-lexikon-100.html (letzter Aufruf: 29.09.2022)
 * _(3)_ 
 https://rp-online.de/schulprojekte/lesepass/warum-englisch-die-weltsprache-ist_aid-20334079 (letzter Aufruf: 29.09.2022)
+*_(4)_

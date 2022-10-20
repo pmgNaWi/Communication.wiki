@@ -2,6 +2,10 @@
 # Einleitung
 
 Nicht nur wir Menschen, auch Pflanzen kommunizieren untereinander. Doch gibt es beim Menschen nur eine “Art” , den Homo Sapiens. Unsere Kommunikation untereinander, zumindest verbal, kann jedoch trotzdem durch die Sprachbarriere stark eingeschränkt werden. Wie ist das bei Pflanzen? Haben auch sie verschiedene Sprachen oder Besonderheiten der Kommunikation innerhalb einer Art? Oder abhängig vom Gebiet, in dem sie leben? Denn sie könnten sich ja auch dadurch an einen Lebensraum anpassen. Und welche Formen der Kommunikation gibt es bei ihnen bzw. gibt es so etwas wie eine „Pflanzensprache“ überhaupt? Treten sie auch mit ihrem Umfeld, anderen Lebewesen, in Kontakt? In diesem Blogbeitrag möchten wir u.a. auf diese Fragen eingehen und uns dem aktuellen Stand der Forschung zur Kommunikation von Pflanzen widmen. Denn eins steht mittlerweile fest: auch sie tauschen sich untereinander aus, nur eben ein bisschen anders als Menschen und vielleicht nicht auf den ersten Blick bemerkbar.
+
+![image](https://user-images.githubusercontent.com/112691719/197035530-b547e599-ba22-44b6-84ee-fbacefb542e5.jpeg)
+
+Gemeinschaft wird hier großgeschrieben 
 _________________
 # Hauptteil
 

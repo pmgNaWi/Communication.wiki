@@ -62,7 +62,7 @@ Quellen:
  https://www.br.de/kinder/englisch-wie-die-englische-sprache-zur-weltsprache-wurde-kinder-lexikon-100.html (letzter Aufruf: 29.09.2022)
 * _(3)_ 
 https://rp-online.de/schulprojekte/lesepass/warum-englisch-die-weltsprache-ist_aid-20334079 (letzter Aufruf: 29.09.2022)
-*_(4)_
-*_(4)_
-*_(6)_ (https://karrierebibel.de/wp-content/uploads/2016/11/Mimik-Gesichtsausdruck-Koerpersprache-Kommunikation.jpg) (letzter Aufruf: 29.09.2022)
+* _(4)_
+* _(5)_
+* _(6)_ (https://karrierebibel.de/wp-content/uploads/2016/11/Mimik-Gesichtsausdruck-Koerpersprache-Kommunikation.jpg) (letzter Aufruf: 29.09.2022)
 

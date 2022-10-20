@@ -33,6 +33,16 @@ Zu diesem Thema möchte ich mit einer kurzen Erzählung einsteigen: Ende des 20.
 
 [ZDF Mediathek: Terra X- Rätselhafte Phänomene](https://www.zdf.de/dokumentation/terra-x/raetselhafte-phaenomene-diamantenfieber-und-sprechende-pflanzen-mit-dirk-steffens-100.html)
 
+**III. Synchronisation**
+
+Laubbäume stimmen sich über die Blütejahre ab, d.h. sie tragen nur alle paar Jahre Blüten, dafür aber alle gleichzeitig. Das ist ein Schutz vor Waldtieren, welche sonst viele Samen fressen würden und die Vermehrung extrem schmälern würden. Indem die Bäume nicht jedes Jahr tragen, reduzieren sich in diesen Jahren die Artbestände, da sie nicht so viel nährstoffreiche Nahrung finden und können dann in den Blütenjahren nicht ganz so viel Schaden anrichten, da sie ja weniger sind.
+
+**IV. Alte und junge Bäume**
+
+
+**V. Rivalitäten zwischen verschiedenen Arten**
+
+
 
 
 

@@ -55,3 +55,5 @@ Das Internet hat alles noch mal geändert. Man kann E-Mails schreiben, eine Nach
 Heutzutage ist es normal, wenn man sich an den PC setzt und mit Freunden, die teilweise mehrere Kilometer entfernt sind redet und gemeinsam Videos schaut und spielt, oder gar Videoanrufe durchführt.
 
 Quellen:
+_(1)_ https://www.ethnologue.com/guides/ethnologue200 (letzter Aufruf: 29.09.2022)
+_(2)_

@@ -5,14 +5,12 @@ Nicht nur wir Menschen, auch Pflanzen kommunizieren untereinander. Doch gibt es 
 _________________
 # Hauptteil
 
-## BTW animals and plants- Maria?
+## BTW animals and plants- Maria
 ____________
 ## Communication of plants: intraspecific (innerartlich) - Rike
 
 - Buch: das geheime Leben der Bäume, Peter Wohlleben
 - [Intelligenz der Pflanzen](https://www.deutschlandfunkkultur.de/die-intelligenz-der-pflanzen-102.html)
-
-**Hauptteil**
 
 Auch wenn man es im ersten Moment beim Spaziergang durch den Wald nicht unbedingt mitbekommt, auch Pflanzen (ich fokussiere mich in meinem Beitrag hauptsächlich auf Bäume) betreiben eine rege Kommunikation, welche teilweise erstaunliche Ähnlichkeiten zu denen der Menschen aufweist. Auch wenn es in der Forstwirtschaft oft anders gepredigt wird, herrscht bei Bäumen (innerhalb einer Art) selten ein starker Konkurrenzkampf (wenn sie in natürlichen Wäldern wachsen) nach dem Prinzip: nur der Stärkste überlebt. Dies hat einen ganz simplen Grund: Bäume sind als Einzelgänger viel empfindlicher. Das gilt nicht nur für den Schädlingsbefall, sondern beginnt schon bei der Anpassung an abiotische Faktoren, welche z.T. großen Schaden anrichten können. Wenn z.B. ein starker Wind kommt, so kann er einzeln stehende Bäume viel leichter umreißen als einen ganzen Wald, in welchem er durch viele Bäume ausgebremst wird. Deshalb werden auch kränkliche Exemplare nicht im Stich gelassen und von kräftigeren unterstützt. Aber wie unterstützen Bäume sich gegenseitig?  
 
@@ -23,6 +21,8 @@ Ein Großteil der Kommunikation findet tatsächlich über die Wurzeln der Pflanz
 **II. Duftstoffe**
 
 Zu diesem Thema möchte ich mit einer kurzen Erzählung einsteigen: Ende des 20. Jahrhunderts kam es in Südafrika zu Todesfällen bei Antilopen, welche in Gehegen gehalten wurden. Forscher waren zuerst sehr verwirrt, denn bis auf den Zaun gab es zu der Lebensweise der in Freiheit lebenden Antilopen keine gro´ßen Unterschiede. Sie fraßen sogar, wie ihre freien Artgenossen, die Blätter von Akazienbäumen. Doch sollte sich später herausstellen: genau diese waren der Grund für das Tiersterben! Fressen die Tiere die Blätter ab, so steigt die Konzentration des Bitterstoffes Tannin stark an. Dadurch werden sie unverdaulich für die Tiere. Um aber nicht nur sich selbst zu schützen, sondern auch seine eigenen Artgenossen zu warnen, setzt der betroffene Baum das Gas Ethylen frei, welches vom Wind zu weiteren Akazien getragen wird. Diese können reagieren und ebenfalls Tannin anlagern. Die in Freiheit lebenden Antilopen ziehen einfach zum nächsten Baum entgegen der Windrichtung weiter, doch den eingezäunten blieb diese Möglichkeit verwehrt, weshalb sie gezwungen waren, Blätter mit Tannin zu fressen, woran sie in einigen Fällen dann starben. (Dieses Thema gehört auch teilweise zu Kommunikation zwischen Tieren und Pflanzen) 
+
+[ZDF Mediathek: Terra X- Rätselhafte Phänomene](https://www.zdf.de/dokumentation/terra-x/raetselhafte-phaenomene-diamantenfieber-und-sprechende-pflanzen-mit-dirk-steffens-100.html)
 
 
  

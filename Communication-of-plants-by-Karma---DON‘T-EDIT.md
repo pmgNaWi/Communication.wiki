@@ -1,7 +1,7 @@
 
  # BTW animals and plants- Maria?
-
- # Innerhalb einer Art- Rike, (Katie)
+_____________
+ # Innerhalb einer Art- Rike
 - Buch: das geheime Leben der Bäume, Peter Wohlleben
 - [Intelligenz der Pflanzen](https://www.deutschlandfunkkultur.de/die-intelligenz-der-pflanzen-102.html)
 
@@ -22,6 +22,7 @@ Ein Großteil der Kommunikation findet tatsächlich über die Wurzeln der Pflanz
 **Warum/Worüber Pflanzen sich unterhalten**
 
 [^1]: Das geheime Leben der Bäume
+____________________________________________________
  # BTW different sorts and environment- Katie
 
 Die Pflanze leitet im Inneren Informationen über elektrische, chemische und hydraulische Signale weiter. So besitzt sie drei verschiedene Systeme, die unabhängig voneinander, sowie komplementär funktionieren und für kleine und große Distanzen geeignet sind.
@@ -36,7 +37,10 @@ Zusammengefasst lässt sich entnehmen, dass sich die Intelligenz bei Pflanzen a
 
 [Lernhelfer- Bestandteile der Pflanze](https://www.lernhelfer.de/schuelerlexikon/biologie-abitur/)
   
+![image](https://user-images.githubusercontent.com/112691719/196995298-aa6648f5-44b5-4a1d-bba6-f3ceec67ec8f.jpeg)
 
+Bäume und Pilze- nicht nur oberirdisch in enger Verbindung
+_____________
 [WDR Plants communication](https://www1.wdr.de/wissen/natur/pflanzen-kommunikation-wurzeln-100.html)
 
 

@@ -54,11 +54,11 @@ Das Internet hat alles noch mal geändert. Man kann E-Mails schreiben, eine Nach
 Über Social Media kann man Fotos und Nachrichten verbreiten und lesen aus aller Welt. Man kann an Fotos aus dem Alltag verschiedener Leute sehen (reale Momente, sowie gestellte Momente).
 Heutzutage ist es normal, wenn man sich an den PC setzt und mit Freunden, die teilweise mehrere Kilometer entfernt sind redet und gemeinsam Videos schaut und spielt, oder gar Videoanrufe durchführt.
 
-Quellen:
+* Quellen:
 
-_(1)_ 
-https://www.ethnologue.com/guides/ethnologue200 (letzter Aufruf: 29.09.2022)
-_(2)_ 
-https://www.br.de/kinder/englisch-wie-die-englische-sprache-zur-weltsprache-wurde-kinder-lexikon-100.html (letzter Aufruf: 29.09.2022)
-_3_ 
+* _(1)_ 
+ https://www.ethnologue.com/guides/ethnologue200 (letzter Aufruf: 29.09.2022)
+* _(2)_ 
+ https://www.br.de/kinder/englisch-wie-die-englische-sprache-zur-weltsprache-wurde-kinder-lexikon-100.html (letzter Aufruf: 29.09.2022)
+* _(3)_ 
 https://rp-online.de/schulprojekte/lesepass/warum-englisch-die-weltsprache-ist_aid-20334079 (letzter Aufruf: 29.09.2022)

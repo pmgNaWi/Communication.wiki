@@ -52,11 +52,11 @@ And if you want to know more about semiconductors, you can read the short chapte
 
 ## how does a transistor work?
 
-The transistor consists of two circuis:
+The transistor consists of two circuits:
 1.	Working circuit (above detector and collector)
 2.	Control circuit (above detector and base)
 
-Thereby he works like a switch because if the voltage is higher than 0.6 V in the control circuit, flows electricity in the working cicuit (it is switched on). And if the voltage doesnt exceed 0.6 V, flows no electricity in the working circuit.
+Thereby he works like a switch because if the voltage is higher than 0.6 V in the control circuit, flows electricity in the working cicuit (it is switched on). And if the voltage doesnt exceed 0.6 V, flows no electricity in the working circuit (3).
 
 >Der Transistor besteht aus zwei Stromkreisen:
 >>1.	Arbeitsstromkreis (über Ermitter und Kollektor)
@@ -64,7 +64,7 @@ Thereby he works like a switch because if the voltage is higher than 0.6 V in th
 >
 >Dadurch funktioniert er wie ein Schalter, wenn im Steuerstromkreis eine Spannung von 0,6 V überschritten wird, fließt im Arbeitsstromkreis der Strom (wird sozusagen eingeschaltet). Und wenn die Spannung von 0.6 V nicht überschritten wird, fließt kein Strom im Arbeitsstromkreis (er ist sozusagen ausgeschaltet).
 
-It also amplifies electricity, by triggering a small current (in the control circuit) a larger one (in the working circuit). And this ratio between the collector current and the base current is known as the „Verstärkungsfaktor“.
+It also amplifies electricity, by triggering a small current (in the control circuit) a larger one (in the working circuit). And this ratio between the collector current and the base current is known as the „Verstärkungsfaktor“ (3).
 
 >Außderm verstärkt der Transistor Strom, indem die kleine Stromstärke im Steuerstromkreis eine größere im Arbeitsstromkreis auslöst. Und dieses Verhältnis vom Kollektorstrom (Arbeitsstromkreis) und Basisstrom (Steuerstromkreis) wird als Verstärkungsfaktor bezeichnet.
 
@@ -84,7 +84,7 @@ You can read [this](http://www.generalatomic.com/teil1/B-IV.html) (in German) to
 
 A tube amplifier consists of a tube in which  is a vacuum. In there is a wire (cathode), a „collecting plate“ (anode) and a control grid. When the tube is heated, the cathode realeases electrons, which are moving to the postive charged anode. A voltage is created on the control grid.The more negatively charged it is, the less electricity flows in the tube. Because particle with the same charge repel each other, and because of that it is difficult for the electrons to arrive the anode. 
 
-In order of that the control grid controls the electricity flow of the tube.
+In order of that the control grid controls the electricity flow of the tube (4).
 
 >Ein Röhrenverstärker besteht aus einer Röhre, worin sich ein Vakuum befindet. Dort ist einmal ein Draht (Kathode), ein „Auffangblech“ (Anode) und das Steuergitter aufzufinden. Bei Erhitzung der Röhre werden Elektronen von der Kathode aus abgegeben, die von der Anode angezogen werden, da diese positiv geladen ist. Am Steuergitter ist eine Spannung angelegt. Je negativer diese Spannung des Steuergitters geladen ist, desto weniger Strom fließt in der Röhre. Da sich Teilchen mit derselben Ladung (in den Fall negativ) abstoßen, dadurch haben es die Elektronen, die von der Kathode ausgehen, deutlich schwieriger zur Anode zu gelangen. 
 >
@@ -95,7 +95,7 @@ The more negatively charged it is, the less electricity flows in the tube. Becau
 
 In the past tube amplifier were used to exchange messages over long distances. But it was soon noticed that there were many cons like the high power consumption. 
 
-As a replacement came the transistor in 1947. It needed less electricity, was smaller and had „a longer life“. Today transistors are used for every tool which switchs, amplifies or calculates, like a alarm system, phones, radios, speakers and so on.
+As a replacement came the transistor in 1947. It needed less electricity, was smaller and had „a longer life“. Today transistors are used for every tool which switchs, amplifies or calculates, like a alarm system, phones, radios, speakers and so on (3).
 
 >Röhrenverstärker wurden früher z.B. für den Austausch von Nachrichten über größere Entfernungen genutzt. Jedoch bemerkte man schnell das diese Art von Verstärkern mehrere Nachteile hat, z.B. der hohe Verbrauch an Strom. 
 >

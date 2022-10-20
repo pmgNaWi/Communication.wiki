@@ -1,11 +1,14 @@
 
- # BTW animals and plants- Maria?
-_____________
- # Innerhalb einer Art- Rike
+# Einleitung
+_________________
+# Hauptteil
+
+## BTW animals and plants- Maria?
+____________
+## Communication of plants: intraspecific (innerartlich) - Rike
+
 - Buch: das geheime Leben der Bäume, Peter Wohlleben
 - [Intelligenz der Pflanzen](https://www.deutschlandfunkkultur.de/die-intelligenz-der-pflanzen-102.html)
-
-## Communication of plants: intraspecific (innerartlich)
 
 **Einleitung**
 
@@ -17,13 +20,13 @@ Auch wenn man es im ersten Moment beim Spaziergang durch den Wald nicht unbeding
 
 **I. Wie Pflanzen kommunizieren**
 
-Ein Großteil der Kommunikation findet tatsächlich über die Wurzeln der Pflanzen statt, wobei diese durchaus unterscheiden können, welche davon zu ihren Artgenossen genossen gehören und welche nicht. Mit den Wurzeln können sie nicht nur elektrische Signale mit einer ungefähren Geschwindigkeit von 1 cm/s versenden (ähnlich wie tierische Nervenzellen, allerdings viel langsamer und nicht nur innerhalb einer Pflanze; Pilze dienen hier als Bechleuniger, auch ein Grund für Symbiose), sondern auch Schallwellen, welche durch Knacken der Wurzeln verursacht wird. Dies wurde an Getreide im Labor ausprobiert und dabei Frequenzen von bis zu 220 Hertz gemessen (als Vergleich: Frauenstimme ca. 200 Hertz). Man könnte natürlich behaupten, dass dieses Knacken nicht zwingend eine Form der Kommunikation sein muss, jedoch reagierten in besagtem Versuch die Wurzeln der anderen Pflanzen (derselben Art) auf das Knacken. Sie nutzen es, um sich gegenseitig vor Feinden zu warnen.  Des Weiteren können Pflanzen über ihre Wurzeln auch Nährstoffe teilen. So wird gewährleistet, dass auch schwächere Exemplare versorgt werden, wenn sie es in diesem Moment nur unzureichend selbst können (auf die Gründe bin ich weiter oben schon mal eingegangen). 
+Ein Großteil der Kommunikation findet tatsächlich über die Wurzeln der Pflanzen statt, wobei diese durchaus unterscheiden können, welche davon zu ihren Artgenossen genossen gehören und welche nicht. Mit den Wurzeln können sie nicht nur elektrische Signale mit einer ungefähren Geschwindigkeit von 1 cm/s versenden (ähnlich wie tierische Nervenzellen, allerdings viel langsamer und nicht nur innerhalb einer Pflanze; Pilze dienen hier als Bechleuniger, auch ein Grund für Symbiose), sondern auch Schallwellen, welche durch Knacken der Wurzeln verursacht wird. Dies wurde an Getreide im Labor ausprobiert und dabei Frequenzen von bis zu 220 Hertz gemessen (als Vergleich: Frauenstimme ca. 200 Hertz). Man könnte natürlich behaupten, dass dieses Knacken nicht zwingend eine Form der Kommunikation sein muss, jedoch reagierten in besagtem Versuch die Wurzeln der anderen Pflanzen (derselben Art) auf das Knacken. Sie nutzen es, um sich gegenseitig vor Feinden zu warnen.  Des Weiteren können Pflanzen über ihre Wurzeln auch Nährstoffe teilen. So wird gewährleistet, dass auch schwächere Exemplare versorgt werden, wenn sie es in diesem Moment nur unzureichend selbst können (auf die Gründe bin ich weiter oben schon mal eingegangen).  
 
 **Warum/Worüber Pflanzen sich unterhalten**
 
 [^1]: Das geheime Leben der Bäume
 ____________________________________________________
- # BTW different sorts and environment- Katie
+## BTW different sorts and environment- Katie
 
 Die Pflanze leitet im Inneren Informationen über elektrische, chemische und hydraulische Signale weiter. So besitzt sie drei verschiedene Systeme, die unabhängig voneinander, sowie komplementär funktionieren und für kleine und große Distanzen geeignet sind.
 1.System: Da Pflanzen keine Nerven und somit keine speziellen Gewebe besitzen, die zu Nervenimpulsen führen können, nutzen sie sogenannte Plasmodesmen, kleine Öffnungen in der Zellwand. So können sie über kleine Distanzen elektrische Signale von einer zur nächsten Zelle über diese Plasmabrücken senden. Für größere Distanzen nutzen sie das Gefäßsystem. Anders als wir Menschen, haben Pflanzen kein Herz, sondern ein hydraulisches System, welches ähnlich arbeitet. In einem Kreislaufsystem innerhalb der Pflanze werden mit Hilfe von zwei verschiedenen Gewebearten Flüssigkeiten transportiert. Es gibt die Xyleme, welche für den Transport von Mineralstoffen aus den Wurzeln nach oben in die Pflanze verantwortlich sind und die Phloeme, die den bei der Fotosynthese entstandenen Zucker abwärts in die Früchte und Wurzeln transportieren. Dieser Kreislauf hat eine spezielle Eigenschaft. Das durch die Wurzeln aufgenommene Wasser verdunstet und muss immer wieder neu aus dem Boden entnommen werden. Um dies zu ermöglichen, existieren in der Pflanze zwei verschiedene Funktionen. Der Transpirationssog und die Kapillarität.
@@ -42,7 +45,8 @@ Zusammengefasst lässt sich entnehmen, dass sich die Intelligenz bei Pflanzen a
 Bäume und Pilze- nicht nur oberirdisch in enger Verbindung
 _____________
 [WDR Plants communication](https://www1.wdr.de/wissen/natur/pflanzen-kommunikation-wurzeln-100.html)
-
+___________
+# Fazit
 
 
 

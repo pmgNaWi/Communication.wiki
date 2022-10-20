@@ -43,10 +43,11 @@ Bei der visuellen Kommunikation kommuniziert man visuell, also Information werde
 
 ### Wie kann man mit Menschen die weiter weg sind kommunizieren?
 Es ist mittlerweile selbstverständlich, dass man mit Menschen kommuniziert, die weit entfernt sind.
-Eine Nachricht über WhatsApp und die andere Person weiß, wie es einem geht, wobei sie in einem komplett anderem Land lebt.
-Vor vielem Jahren war es noch schwierig mit Menschen kommunizieren, die sehr weit weg sind.
-Damals als es noch kein Internet gab, geschweige denn Strom, da wurden Nachrichten noch von Personen übermittelt, wie die heutige Post, nur viel langsamer, denn die Boten transportierten die Nachrichten noch über Pferde.
-1837 [8] mit der Erfindung der Telegraphie mit dem Morsecode, wurde die Kommunikation weltweit revolutioniert.
+Eine Nachricht über WhatsApp und die andere Person weiß, wie es einem geht, wobei sie in einem komplett anderen Land lebt.
+Vor vielen Jahren war es noch schwierig, mit Menschen kommunizieren, die sehr weit weg sind.
+Damals, als es noch kein Internet gab, geschweige denn Strom, da wurden Nachrichten noch von Personen übermittelt, wie die heutige Post, nur viel langsamer, denn die Boten transportierten die Nachrichten noch über Pferde.
+Oder man nutze Rauchzeichen, um sich über eine bestimmte Entfernung zu verständigen, was heutzutage immer noch genutzt wird, um zum Beispiel im Notfall auf sich aufmerksam zu machen.
+1837 [8], mit der Erfindung der Telegrahie mit dem Morsecode, wurde die Kommunikation weltweit revolutioniert.
 Durch die Erfindung des Telefons wurde die Kommunikation ebenfalls revolutioniert.
 Mit Erfindungen des Autos wurden die Briefe mit Autos verteilt, da dies viel schneller war. 
 Später kamen noch Telefax dazu und SMS.

@@ -96,6 +96,8 @@ Rein theoretisch können Gehörlose oder Menschen mit Hörbehinderung jede Ausbi
 
 # Fazit
 
+Die Gebärdensprache ist bisher in Deutschland noch nicht sehr ausgeprägt entwickelt, außerdem weißt es viele Schwierigkeiten auf, hier in Deutschland, als Gehörloser zu leben. Es besteht immer noch Diskriminierung gegenüber erkrankten Menschen und die Gebärdensprache ist zwar vollwertig akzeptiert in Deutschland, trotzdem wird die Sprache, als Erkrankung angesehen. Eigentlich ist es ja nur eine Fremdsprache für uns. Man sollte es nicht als Handycap ansehen, sondern so, dass die betroffenen Personen immer noch normale Menschen sind, die etwas Besonderes mit sich tragen.
+
 [^1]: https://www.amplifon.com/de/amplifon-blog/gebaerdensprache
 [^2]: https://www.geo.de/geolino/mensch/1854-rtkl-gebaerden-wie-gebaerdensprache-funktioniert
 [^3]: https://www.geo.de/geolino/mensch/1854-rtkl-gebaerden-wie-gebaerdensprache-funktioniert

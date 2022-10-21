@@ -107,35 +107,35 @@ Nonverbale Kommunikation ist überall. Man findet sie unter anderem in der Polit
 
 <a name="fn4">[4]</a>: [Ellgring, H.: „Nonverbale Kommunikation“, 1986, Seiten: 7-9, 15, 20-22, 34-36](https://opus.bibliothek.uni-wuerzburg.de/opus4-wuerzburg/frontdoor/deliver/index/docId/4373/file/Ellgring_Nonverbale_Kommunikation_Kopie.pdf)
 
-<a name="fn1">[5]</a>: [Kercher, J., Kobler, Y.: Hausarbeit zum Thema „Nonverbale Kommunikation“, 2001, Universität Hohenheim, Seiten: 8-16](https://www.audimax.de/fileadmin/hausarbeiten/kommunikation/Hausarbeit_Kommunikation_Nonverbale_Kommunikation_WS2000-2001_ahx720.pdf)
+<a name="fn5">[5]</a>: [Kercher, J., Kobler, Y.: Hausarbeit zum Thema „Nonverbale Kommunikation“, 2001, Universität Hohenheim, Seiten: 8-16](https://www.audimax.de/fileadmin/hausarbeiten/kommunikation/Hausarbeit_Kommunikation_Nonverbale_Kommunikation_WS2000-2001_ahx720.pdf)
 
-<a name="fn1">[6]</a>: [Sill, T.: „Was die Gesten der Spitzenpolitiker bedeuten“, 19.07.2017, news.at](https://www.news.at/a/k%C3%B6rpersprache-politik-8233743) | abgerufen am 19.10.2022
+<a name="fn6">[6]</a>: [Sill, T.: „Was die Gesten der Spitzenpolitiker bedeuten“, 19.07.2017, news.at](https://www.news.at/a/k%C3%B6rpersprache-politik-8233743) | abgerufen am 19.10.2022
 
-<a name="fn1">[7]</a>: [„Mimische Muskulatur“, biologie-seite.de](https://www.biologie-seite.de/Biologie/Mimische_Muskulatur) | abgerufen am 20.10.2022
+<a name="fn7">[7]</a>: [„Mimische Muskulatur“, biologie-seite.de](https://www.biologie-seite.de/Biologie/Mimische_Muskulatur) | abgerufen am 20.10.2022
 
-<a name="fn1">[8]</a>: [„Gestik“, biologie-seite.de](https://www.biologie-seite.de/Biologie/Gestik) | abgerufen am 20.10.2022
+<a name="fn8">[8]</a>: [„Gestik“, biologie-seite.de](https://www.biologie-seite.de/Biologie/Gestik) | abgerufen am 20.10.2022
 
-<a name="fn1">[9]</a>: [Lohrmann, J., Kiefer, A.: „Körpersprache“, 20.01.2021, planet-wissen.de](https://www.planet-wissen.de/gesellschaft/kommunikation/koerpersprache/index.html#:~:text=Mimik%2C%20Gestik%2C%20Haltung%20und%20Bewegung,ob%20wir%20uns%20vertrauen%20k%C3%B6nnen) | abgerufen am 20.10.2022
+<a name="fn9">[9]</a>: [Lohrmann, J., Kiefer, A.: „Körpersprache“, 20.01.2021, planet-wissen.de](https://www.planet-wissen.de/gesellschaft/kommunikation/koerpersprache/index.html#:~:text=Mimik%2C%20Gestik%2C%20Haltung%20und%20Bewegung,ob%20wir%20uns%20vertrauen%20k%C3%B6nnen) | abgerufen am 20.10.2022
 
 
-<a name="fn1">[10]</a>: [Knill, M.: „Blickkontakt als Kommunikationsbrücke“, rhetorik.ch](http://www.rhetorik.ch/Blickkontakt/Blickkontakt.html) | abgerufen am 20.10.2022
+<a name="fn10">[10]</a>: [Knill, M.: „Blickkontakt als Kommunikationsbrücke“, rhetorik.ch](http://www.rhetorik.ch/Blickkontakt/Blickkontakt.html) | abgerufen am 20.10.2022
 
-<a name="fn1">[11]</a>: [„Raumorientierung nach Edward T. Hall“, ikud-seminare.de](https://www.ikud.de/glossar/raumorientierung-kulturdimension-nach-edward-t-hall.html)  | abgerufen am 20.10.2022
+<a name="fn11">[11]</a>: [„Raumorientierung nach Edward T. Hall“, ikud-seminare.de](https://www.ikud.de/glossar/raumorientierung-kulturdimension-nach-edward-t-hall.html)  | abgerufen am 20.10.2022
 
-<a name="fn1">[12]</a>: [Gelitz, C.: „Berührungen offenbaren Gefühle“, 20.08.2022, Spektrum.de](https://www.spektrum.de/news/koerpersprache-beruehrungen-offenbaren-gefuehle/2049762)  | abgerufen am 20.10.2022
+<a name="fn12">[12]</a>: [Gelitz, C.: „Berührungen offenbaren Gefühle“, 20.08.2022, Spektrum.de](https://www.spektrum.de/news/koerpersprache-beruehrungen-offenbaren-gefuehle/2049762)  | abgerufen am 20.10.2022
 
-<a name="fn1">[13]</a>: [Wagner, S.: „Darum sind Berührungen so wichtig“, 17.08.2022, Quarks](https://www.quarks.de/gesundheit/darum-sind-beruehrungen-so-wichtig/)  | abgerufen am 20.10.2022
+<a name="fn13">[13]</a>: [Wagner, S.: „Darum sind Berührungen so wichtig“, 17.08.2022, Quarks](https://www.quarks.de/gesundheit/darum-sind-beruehrungen-so-wichtig/)  | abgerufen am 20.10.2022
 
-<a name="fn1">[14]</a>: [„Warum ist nonverbale Kommunikation wichtig?“, landsiedel-seminare.de](https://www.landsiedel-seminare.de/rhetorik/nonverbale-kommunikation.html#warum-wichtig)  | abgerufen am 19.10.2022
+<a name="fn14">[14]</a>: [„Warum ist nonverbale Kommunikation wichtig?“, landsiedel-seminare.de](https://www.landsiedel-seminare.de/rhetorik/nonverbale-kommunikation.html#warum-wichtig)  | abgerufen am 19.10.2022
 
-<a name="fn1">[15]</a>: [Sollmann, U.: „Einführung in Körpersprache und nonverbale Kommunikation“, 2016, 2. Auflage, Seiten: 8-9](https://www.carl-auer.de/media/carl-auer/sample/LP/978-3-8497-0159-8.pdf)  | abgerufen am 20.10.2022
+<a name="fn15">[15]</a>: [Sollmann, U.: „Einführung in Körpersprache und nonverbale Kommunikation“, 2016, 2. Auflage, Seiten: 8-9](https://www.carl-auer.de/media/carl-auer/sample/LP/978-3-8497-0159-8.pdf)  | abgerufen am 20.10.2022
 
-<a name="fn1">[16]</a>: [„Mögliche Lösung: Nonverbale Ausdrucksmöglichkeiten“, lehrerfortbildung-bw.de](https://lehrerfortbildung-bw.de/u_sprachlit/deutsch/bs/6bg/6bg2/2themeneinheit/4wasnonverbal/4loesung/)  | abgerufen am 20.10.2022
+<a name="fn16">[16]</a>: [„Mögliche Lösung: Nonverbale Ausdrucksmöglichkeiten“, lehrerfortbildung-bw.de](https://lehrerfortbildung-bw.de/u_sprachlit/deutsch/bs/6bg/6bg2/2themeneinheit/4wasnonverbal/4loesung/)  | abgerufen am 20.10.2022
 
-<a name="fn1">[17]</a>: [Lexikon der Neurowissenschaft – Emotionen – Tab.: 6, Spektrum.de](https://www.spektrum.de/lexika/showpopup.php?lexikon_id=3&art_id=3405&nummer=500)  | abgerufen am 20.10.2022
+<a name="fn17">[17]</a>: [Lexikon der Neurowissenschaft – Emotionen – Tab.: 6, Spektrum.de](https://www.spektrum.de/lexika/showpopup.php?lexikon_id=3&art_id=3405&nummer=500)  | abgerufen am 20.10.2022
 
-<a name="fn1">[18]</a>: [„Kunstwerk-Analyse: Mona Lisa von Leonardo da Vinci“, Artsper](https://blog.artsper.com/de/ein-naeherer-einblick-de/kunstanalyse-mona-lisa/)  | abgerufen am 20.10.2022
+<a name="fn18">[18]</a>: [„Kunstwerk-Analyse: Mona Lisa von Leonardo da Vinci“, Artsper](https://blog.artsper.com/de/ein-naeherer-einblick-de/kunstanalyse-mona-lisa/)  | abgerufen am 20.10.2022
 
-<a name="fn1">[19]</a>: [C.T.: „Bildanalyse: Mona Lisa“, 2010, dokumente-online.com](https://dokumente-online.com/bildanalyse-mona-lisa-interpretation.html%20abgerufen%20am%2020.10.2022)  | abgerufen am 20.10.2022
+<a name="fn19">[19]</a>: [C.T.: „Bildanalyse: Mona Lisa“, 2010, dokumente-online.com](https://dokumente-online.com/bildanalyse-mona-lisa-interpretation.html%20abgerufen%20am%2020.10.2022)  | abgerufen am 20.10.2022
 
-<a name="fn1">[20]</a>: [„Begrüßungsrituale weltweit“, bildungsraum.at](https://www.bildungsraum.at/begruessungsrituale-weltweit/)  | abgerufen am 20.10.2022
+<a name="fn20">[20]</a>: [„Begrüßungsrituale weltweit“, bildungsraum.at](https://www.bildungsraum.at/begruessungsrituale-weltweit/)  | abgerufen am 20.10.2022

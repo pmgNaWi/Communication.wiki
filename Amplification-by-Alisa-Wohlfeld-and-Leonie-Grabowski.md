@@ -122,11 +122,11 @@ As a replacement came the transistor in 1947. It needed less electricity, was sm
 
 (3): Schulbuch von Herr Knierim 
 
-> (3a): Seite 84
+> (3a): Page 84
 
-> (3b): Seite 85
+> (3b): Page 85
 
-> (3c): Seite 87
+> (3c): Page 87
 
 
 (4): https://www.likehifi.de/allgemein/faszination-roehre-so-funktionieren-roehrenverstaerker/

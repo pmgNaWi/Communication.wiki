@@ -71,7 +71,7 @@ It also amplifies electricity, by triggering a small current (in the control cir
 
 >Außderm verstärkt der Transistor Strom, indem die kleine Stromstärke im Steuerstromkreis eine größere im Arbeitsstromkreis auslöst. Und dieses Verhältnis vom Kollektorstrom (Arbeitsstromkreis) und Basisstrom (Steuerstromkreis) wird als Verstärkungsfaktor bezeichnet.
 
-# semiconductor
+## semiconductor
 
 A semiconductor works basically with the known electron exchange (negative flows to positive, positive electrons to negative). The semiconductor diode is always p-semiconductor (positive) or n-semiconductor (negative). They never change. The electrons flow in the respective directions, depending on how the connections are polarized. When the charge carrier are meeting, the barrier layer reduces (—> forward direction). If the charge carrier don’t meet (with polarity reversal) the electrons are flowing from the barrier layer and the resistance increases (—> blocking direction). (2b)
  
@@ -81,7 +81,7 @@ You can read [this](http://www.generalatomic.com/teil1/B-IV.html) (in German) to
 
 > Auf [dieser](http://www.generalatomic.com/teil1/B-IV.html) Seite (auf deutsch) wird die Funktionsweise von Halbleiterdioden näher erklärt. 
 
-# tube amplifier
+## tube amplifier
 
 A tube amplifier consists of a tube in which  is a vacuum. In there is a wire (cathode), a „collecting plate“ (anode) and a control grid. When the tube is heated, the cathode realeases electrons, which are moving to the postive charged anode. A voltage is created on the control grid.The more negatively charged it is, the less electricity flows in the tube. Because particle with the same charge repel each other, and because of that it is difficult for the electrons to arrive the anode. 
 

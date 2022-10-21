@@ -78,6 +78,8 @@ Zusammengefasst lässt sich entnehmen, dass sich die Intelligenz bei Pflanzen a
 Bäume und Pilze- nicht nur oberirdisch in enger Verbindung
 _____________
 [WDR Plants communication](https://www1.wdr.de/wissen/natur/pflanzen-kommunikation-wurzeln-100.html)
+
+Fotos: Rike Beyersdorfer 
 ___________
 # Fazit
 

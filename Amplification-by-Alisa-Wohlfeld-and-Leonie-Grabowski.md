@@ -59,7 +59,7 @@ The transistor consists of two circuits:
 1.	Working circuit (above detector and collector)
 2.	Control circuit (above detector and base)
 
-Thereby he works like a switch because if the voltage is higher than 0.6 V in the control circuit, flows electricity in the working cicuit (it is switched on). And if the voltage doesnt exceed 0.6 V, flows no electricity in the working circuit (3).
+Thereby he works like a switch because if the voltage is higher than 0.6 V in the control circuit, flows electricity in the working cicuit (it is switched on). And if the voltage doesnt exceed 0.6 V, flows no electricity in the working circuit (3a).
 
 >Der Transistor besteht aus zwei Stromkreisen:
 >>1.	Arbeitsstromkreis (über Ermitter und Kollektor)
@@ -67,7 +67,7 @@ Thereby he works like a switch because if the voltage is higher than 0.6 V in th
 >
 >Dadurch funktioniert er wie ein Schalter, wenn im Steuerstromkreis eine Spannung von 0,6 V überschritten wird, fließt im Arbeitsstromkreis der Strom (wird sozusagen eingeschaltet). Und wenn die Spannung von 0.6 V nicht überschritten wird, fließt kein Strom im Arbeitsstromkreis (er ist sozusagen ausgeschaltet).
 
-It also amplifies electricity, by triggering a small current (in the control circuit) a larger one (in the working circuit). And this ratio between the collector current and the base current is known as the „Verstärkungsfaktor“ (3).
+It also amplifies electricity, by triggering a small current (in the control circuit) a larger one (in the working circuit). And this ratio between the collector current and the base current is known as the „Verstärkungsfaktor“ (3b).
 
 >Außderm verstärkt der Transistor Strom, indem die kleine Stromstärke im Steuerstromkreis eine größere im Arbeitsstromkreis auslöst. Und dieses Verhältnis vom Kollektorstrom (Arbeitsstromkreis) und Basisstrom (Steuerstromkreis) wird als Verstärkungsfaktor bezeichnet.
 
@@ -94,9 +94,9 @@ The more negatively charged it is, the less electricity flows in the tube. Becau
 
 # the use of amplification 
 
-In the past tube amplifier were used to exchange messages over long distances. But it was soon noticed that there were many cons like the high power consumption. 
+In the past tube amplifier were used to exchange messages over long distances. But it was soon noticed that there were many cons like the high power consumption (3c).
 
-As a replacement came the transistor in 1947. It needed less electricity, was smaller and had „a longer life“. Today transistors are used for every tool which switchs, amplifies or calculates, like a alarm system, phones, radios, speakers and so on (3).
+As a replacement came the transistor in 1947. It needed less electricity, was smaller and had „a longer life“. Today transistors are used for every tool which switchs, amplifies or calculates (3c), like a alarm system, phones, radios, speakers and so on (3a,b).
 
 >Röhrenverstärker wurden früher z.B. für den Austausch von Nachrichten über größere Entfernungen genutzt. Jedoch bemerkte man schnell das diese Art von Verstärkern mehrere Nachteile hat, z.B. der hohe Verbrauch an Strom. 
 >
@@ -120,7 +120,14 @@ As a replacement came the transistor in 1947. It needed less electricity, was sm
 
 > (2b): B.IV (1. Halbleiterdioden)
 
-(3): 
+(3): Schulbuch von Herr Knierim 
+
+> (3a): Seite 84
+
+> (3b): Seite 85
+
+> (3c): Seite 87
+
 
 (4): https://www.likehifi.de/allgemein/faszination-roehre-so-funktionieren-roehrenverstaerker/
 

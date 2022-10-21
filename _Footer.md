@@ -4,11 +4,11 @@ Finger weg von fremden Seiten!
 
 ***
 
-# Berka und Frauensee 30.09.-03.10.2022
+# Berka und Frauensee 30.09.-03.10.2022 ✅
 
-# Herda 07.-09.10.2022
+# Herda 07.-09.10.2022 ✅
 
-# Oberzella 07.-10.10.2022
+# Oberzella 07.-10.10.2022 ✅
 
 # Fernbreitenbach 21.-23.10.2022
 

@@ -14,8 +14,8 @@ _________________
 ____________
 ## Communication of plants: intraspecific (innerartlich) - Rike
 
-- Buch: das geheime Leben der Bäume, Peter Wohlleben
-- [Intelligenz der Pflanzen](https://www.deutschlandfunkkultur.de/die-intelligenz-der-pflanzen-102.html)
+- Buch: das geheime Leben der Bäume, Peter Wohlleben, Ludwig Verlag 2015
+
 
 Auch wenn man es im ersten Moment beim Spaziergang durch den Wald nicht unbedingt mitbekommt, auch Pflanzen (ich fokussiere mich in meinem Beitrag hauptsächlich auf Bäume) betreiben eine rege Kommunikation, welche teilweise erstaunliche Ähnlichkeiten zu denen der Menschen aufweist. Auch wenn es in der Forstwirtschaft oft anders gepredigt wird, herrscht bei Bäumen (innerhalb einer Art) selten ein starker Konkurrenzkampf (wenn sie in natürlichen Wäldern wachsen) nach dem Prinzip: nur der Stärkste überlebt. Dies hat einen ganz simplen Grund: Bäume sind als Einzelgänger viel empfindlicher. Das gilt nicht nur für den Schädlingsbefall, sondern beginnt schon bei der Anpassung an abiotische Faktoren, welche z.T. großen Schaden anrichten können. Wenn z.B. ein starker Wind kommt, so kann er einzeln stehende Bäume viel leichter umreißen als einen ganzen Wald, in welchem er durch viele Bäume ausgebremst wird. Deshalb werden auch kränkliche Exemplare nicht im Stich gelassen und von kräftigeren unterstützt. Aber wie unterstützen Bäume sich gegenseitig?  
 
@@ -26,6 +26,10 @@ Alleine ist nicht immer sicher
 **I. Wurzeln**
 
 Ein Großteil der Kommunikation findet tatsächlich über die Wurzeln der Pflanzen statt, wobei diese durchaus unterscheiden können, welche davon zu ihren Artgenossen gehören und welche nicht. Mit den Wurzeln können sie nicht nur elektrische Signale mit einer ungefähren Geschwindigkeit von 1 cm/s versenden (ähnlich wie tierische Nervenzellen, allerdings viel langsamer und nicht nur innerhalb einer Pflanze; Pilze dienen hier als Bechleuniger, auch ein Grund für Symbiose), sondern auch Schallwellen, welche durch Knacken der Wurzeln verursacht wird. Dies wurde an Getreide im Labor ausprobiert und dabei Frequenzen von bis zu 220 Hertz gemessen (als Vergleich: Frauenstimme ca. 200 Hertz). Man könnte natürlich behaupten, dass dieses Knacken nicht zwingend eine Form der Kommunikation sein muss, jedoch reagierten in besagtem Versuch die Wurzeln der anderen Pflanzen (derselben Art) auf das Knacken. Sie nutzen es, um sich gegenseitig vor Feinden zu warnen. Wenn ein Baum also isoliert von den anderen ist (keine Wurzelverbindung), so wird er auch nicht über drohende Gefahren informiert und kann sich nicht vor ihnen wappnen, im Umkehrschluss dann allerdings auch andere nicht warnen, wenn er selbst angegriffen wird. Wie stark ausgeprägt die Bindung zwischen verschiedenen Bäumen ist, kann sehr variabel sein, ebenso wie bei uns Menschen. Manche Bäume sollen sogar so innige "Beziehungen" haben, dass sie zusammen sterben oder Rücksicht auf den Nachbarn bei der Ausbreitung der Krone nehmen. Des Weiteren können Pflanzen über ihre Wurzeln auch Nährstoffe teilen. So wird gewährleistet, dass auch schwächere Exemplare versorgt werden, wenn sie es in diesem Moment nur unzureichend selbst können (auf die Gründe bin ich weiter oben schon mal eingegangen). Diese Unterstützung und rege Kommunikation kommt in naturbelassenen Wäldern/Landschaften deutlich häufiger vor als bei z.B. Kulturpflanzen, da ihnen durch die gezielte Züchtung auf bestimmte Eigenschaften bzw. Merkmale oft sowohl die Fähigkeit(en) zur unterirdischen, als auch zur oberirdischen Kommunikation abhanden kamen. Dies ist auch einer der Gründe dafür, weshalb auf Feldern häufig viele Pestizide eingesetzt werden müssen, um Schädlinge von den Pflanzen fernzuhalten.
+
+- [Intelligenz der Pflanzen](https://www.deutschlandfunkkultur.de/die-intelligenz-der-pflanzen-102.html)
+- Massimo Maffei, MaxPlanckForschung (3/2007, S. 65)
+- Gagliano, Monica, et al.: Towards understanding plant bioacoustics, in: Trends in plants science, Vol. 954, S. 1-3
 
 **II. Duftstoffe**
 

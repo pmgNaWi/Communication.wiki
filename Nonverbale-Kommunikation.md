@@ -47,22 +47,22 @@ Um die Möglichkeiten von Missdeutungen einzelner Signale zu zeigen: eine kleine
   </tr>
   <tr>
     <td>Erhobener Zeigefinger</td>
-    <td></td>
-    <td></td>
+    <td>Warnung oder Mahnung</td>
+    <td>Verbildlichung der Zahl eins</td>
   </tr>
- <tr>
-    <td>Erhobener Zeigefinger</td>
-    <td></td>
-    <td></td>
+  <tr>
+    <td>Stirnrunzeln</td>
+    <td>Ärger</td>
+    <td>Besorgnis</td>
   </tr>
- <tr>
-    <td>Erhobener Zeigefinger</td>
-    <td></td>
-    <td></td>
+  <tr>
+    <td>Gesenkter Blick</td>
+    <td>Trauer</td>
+    <td>Müdigkeit</td>
   </tr>
- <tr>
-    <td>Erhobener Zeigefinger</td>
-    <td></td>
-    <td></td>
+  <tr>
+    <td>Starrer Blick ins Leere</td>
+    <td>Desinteresse</td>
+    <td>Konzentration</td>
   </tr>
 </table>

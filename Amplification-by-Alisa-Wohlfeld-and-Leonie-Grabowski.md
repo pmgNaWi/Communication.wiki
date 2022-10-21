@@ -16,8 +16,7 @@ Soundwaves, which are „the periodic moving of stimulated airmolecules“ (1b),
  
 > Schallwellen, also „die periodische Auslenkung angeregter Luftmoleküle“ (1b) werden von schwingenden „Schallquellen“ (1c) (das können Saiten, Platten, Luftsäulen o.Ä. sein) erzeugt. Die Schallgeschwindigkeit ist dabei abhängig von Faktoren wie u.a. der Luftfeuchtigkeit (—> Änderung der Dichte). (1d)  
 
-# transistors
-
+# Amplifiers
 Amplifiers use transistors to increase the electric signals that are converted into sound by the amplifier.
  
 > In Verstärkern werden zur Verstärkung der elektrischen Signale Transistoren genutzt, die vom Verstärker in Töne umgewandelt werden.
@@ -25,6 +24,10 @@ Amplifiers use transistors to increase the electric signals that are converted i
 There are two types of amplifiers. The first one, the tube amplifier is the older one, which we will talk about very briefly. The second kind, the amplifier that uses transistors, is the technology we will talk about mainly. 
 
 > Es gibt zwei Arten von Verstärkern. Der erste, der Röhrenverstärker ist älter, weshalb ich nur sehr knapp davon erzählen werde. Der zweite Art, ein Verstärker der Transistoren nutzt, ist die Technologie, über die ich hauptsächlich berichten werde.
+
+Remember, to be increased by the transistor the sound signals are transferred into electric signals. And increased electric signals are transferred back into sound signals to be hearable louder (roughly explained).
+
+> Nicht vergessen, um durch den Transistor verstärkt zu werden, werden akustische Signale in elektrische Signale umgewandelt. Und diese elektrischen Signale werden zurück in akustische Signale umgewandelt, die man lauter hören kann (grob erklärt).
 
 ## what‘s a transistor
 
@@ -67,10 +70,6 @@ Thereby he works like a switch because if the voltage is higher than 0.6 V in th
 It also amplifies electricity, by triggering a small current (in the control circuit) a larger one (in the working circuit). And this ratio between the collector current and the base current is known as the „Verstärkungsfaktor“ (3).
 
 >Außderm verstärkt der Transistor Strom, indem die kleine Stromstärke im Steuerstromkreis eine größere im Arbeitsstromkreis auslöst. Und dieses Verhältnis vom Kollektorstrom (Arbeitsstromkreis) und Basisstrom (Steuerstromkreis) wird als Verstärkungsfaktor bezeichnet.
-
-Remember, to be increased by the transistor the sound signals are transferred into electric signals.
-
-> Nicht vergessen, um durch den Transistor verstärkt zu werden, werden akustische Signale in elektrische Signale umgewandelt. 
 
 # semiconductor
 

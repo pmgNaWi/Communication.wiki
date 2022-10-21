@@ -11,6 +11,9 @@ _________________
 # Hauptteil
 
 ## BTW animals and plants- Maria
+
+![image](https://user-images.githubusercontent.com/112691719/197264428-fcd1f3ca-8103-424e-a97f-05a31241db57.jpeg)
+
 ____________
 ## Communication of plants: intraspecific (innerartlich) - Rike
 

@@ -50,7 +50,9 @@ Ist ein Samen erfolgreich angegangen und ein neuer kleiner Baum daraus entstande
 
 **V. Rivalitäten zwischen verschiedenen Arten**
 
-Es gibt im Pflanzenreich, wie eigentlich überall, natürlich nicht nur Friede,( Freude, Eierkuchen,) sondern auch ständigen Konkurrenzkampf zwischen verschiedenen Arten. So hat z.B. die Buche ein ziemlich perfides System, Eichen zu verdrängen und sich an ihrer Stelle breit zu machen: zu beginn wächst sie neben einem großen Eichenbaum, später beginnt sie, ihre eigenen zwischen die Wurzeln der Eiche zu drängen und so an Mineralstoffe und Wasser zu kommen, welche der große Baum vorher für sich allein nutzte. Wenn sie dann mit ihren Kronen auf einer Höhe sind, drängt sich die Buche langsam in die Krone der Eiche, bis diese irgendwann nicht mehr genug Licht bekommt und eingeht (Buchen besitzen, im Gegensatz zu Eichen, die Fähigkeit, ihre Kronen ein Leben lang auszubauen).
+Es gibt im Pflanzenreich, wie eigentlich überall, natürlich nicht nur Friede,( Freude, Eierkuchen,) sondern auch ständigen Konkurrenzkampf zwischen verschiedenen Arten. So hat z.B. die Buche ein ziemlich perfides System, Eichen zu verdrängen und sich an ihrer Stelle breit zu machen: zu beginn wächst sie neben einem großen Eichenbaum, später beginnt sie, ihre eigenen zwischen die Wurzeln der Eiche zu drängen und so an Mineralstoffe und Wasser zu kommen, welche der große Baum vorher für sich allein nutzte. Wenn sie dann mit ihren Kronen auf einer Höhe sind, drängt sich die Buche langsam in die Krone der Eiche, bis diese irgendwann nicht mehr genug Licht bekommt und eingeht (Buchen besitzen, im Gegensatz zu Eichen, die Fähigkeit, ihre Kronen ein Leben lang auszubauen). Dieses Beispiel zeigt, dass Pflanzen, um für ihre eigene Art neuen Lebensraum zu bekommen, anderen Arten auch sehr gut latent und defensiv, aber dennoch bestimmt klar machen können: hier ist jetzt mein neuer Bereich, nicht mehr deiner. 
+
+- Peter Wohlleben, das geheime Leben der Bäume, S. 66 f
 
 
 

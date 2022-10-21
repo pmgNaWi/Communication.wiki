@@ -121,6 +121,6 @@ As a replacement came the transistor in 1947. It needed less electricity, was sm
 
 (3): 
 
-(4):
+(4): https://www.likehifi.de/allgemein/faszination-roehre-so-funktionieren-roehrenverstaerker/
 
 

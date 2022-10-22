@@ -12,6 +12,33 @@ _________________
 
 ## BTW animals and plants- Maria
 
+Warum sollten Pflanzen mit Tieren kommunizieren oder umgekehrt?
+Nur, weil wir es nicht mitbekommen, heißt das nicht, dass es diese Kommunikation nicht gibt. Die Kommunikation, die hier stattfindet, ist sogar überlebensnotwendig. Und das in mehrerlei Hinsicht:
+
+Auf der einen Seite kommunizieren Pflanzen mit Tieren, um nicht durch ungünstige Umstände (zum Beispiel Fressfeinde) ausgelöscht zu werden und brauchen die Hilfe bestimmter Tiere.
+Auf der anderen Seite kann die Kommunikation auch dazu notwendig sein, sich vor den Tieren zu schützen.
+Und zuletzt könnten sich so einige Pflanzen gar nicht mehr vermehren ohne die Kommunikation mit ihren Bestäubern oder sie sind ganz und gar abhängig, da sie in Symbiose leben.
+
+Wie die Pflanze es anstellt, dass zu ihrer Verteidigung die Feinde ihrer Feinde zur Hilfe kommen, damit sie nicht gefressen wird, ist erstaunlich. Sie rufen um Hilfe, indem sie Duftstoffe abgeben, die ihre Helfer anlocken. Als Beispiel die Maispflanze: Wenn sie von einer Raupe befallen wird, sondert sie einen Geruch ab, der Schlupfwespen anlockt. Diese gelten als natürlicher Feind der Raupe und beseitigen den Schädling der Maispflanze.
+Man forscht bereits daran, wie man sich diese Abwehrtricks für die biologische Schädlingsbekämpfung nutzbar machen kann und in Zukunft auf Pestizide verzichten kann.1
+
+Fressfeinde und Schädlinge werden aber auch durch ein abschreckenderes Äußeres (Dornen, Stacheln, Haare, spitze und scharfkantige Blätter sowie beißende Gerüche) ferngehalten. Zum Beispiel wird keiner zweimal eine Brennessel berühren.
+Auch das äußere Erscheinungsbild von Pflanzen sowie der süße Nektar und der Duft der Blüten senden unmissverständliche Botschaften an bestimmte Tiere. So locken sie die Insekten zur Bestäubung an. Und zwar für genau die Insekten, die sie brauchen. Für andere bleiben sie völlig uninteressant.
+
+Die Gase, die Pflanzen abgeben, nennen wir auch sekundäre Pflanzenstoffe. Als Beispiel Aspirin, das Schädlinge abtötet. Sie produzieren auch Stoffe, die Insektenhormonen ähneln, meist aber um ein Vielfaches effizienter sind und bei Schädlingen in der Regel tödliche Entwicklungsstörungen hervorrufen.2
+
+Die in Symbiose lebenden Organismen sind gegenseitig voneinander abhängig und ziehen Vorteile aus der Gemeinschaft mit ihren Partnern. Solche Beziehungen treten auch zwischen Pflanzen und Tieren auf. Der größere Partner wird dabei als Wirt, der kleinere als Symbiont bezeichnet.3
+Zum Beispiel gibt es Pflanzen, die für ihre Bestäubung Ihre Blütenform so weit spezialisiert haben, dass nur noch ganz bestimmte Insekten ins Innere zum Nektar krabbeln können und umgekehrt die Insekten sich dieser Form anpassen wie die Paranussbaum-Blüte und die Prachtbiene. Aber auch die Blattschneider-Ameise und ein Pilz sind eine Symbiose eingegangen. Sie füttert den Pilz mit Blättern in ihrem unterirdischen Bau. Der Pilz dient dann der Ameise als Nahrungsquelle. Auch unter Wasser gibt es Symbiosen zwischen Pflanzen und Tieren. Zum Beispiel die Koralle: Korallen sind Tiere, die mit Algen zusammen leben. Die Algen bekommen Licht und einen sicheren Ort zum Leben und die Korallen bekommen dafür Sauerstoff und Zucker. Ein weiteres Beispiel sind der Clownfisch und die Anemone. Er hält die Tentakel der Seeanemone sauber, dafür bietet sie ihm ein Versteck.4
+
+Nehmen Tiere also die Kommunikation der Pflanzen also nur unbewusst wahr, indem sie zum Beispiel einen Geruch mögen oder nicht? Nein, auch die Tiere können bewusst mit den Pflanzen kommunizieren. Forscher an der Universität in Bristol Großbritannien fanden heraus, dass Insekten in der Lage sind, die unterschiedlichen elektrischen Felder der Pflanzen zu unterscheiden und sich ihren Standort zu merken. Zum Beispiel hatten Bienen kleinste Details der elektrischen Felder der Pflanzen wahrnehmen können und sich so die besonders nektarreichen Standorte gut einprägen können. Da sich das elektrische Feld der Pflanzen nach jedem Bienenbesuch änderte, vermuteten die Forscher auf diesem Weg eine Art Kommunikation zwischen Pflanzen und Insekten. Wie die Tiere die elektrischen Felder wahrnehmen können, bleibt ein Rätsel.5
+
+1 https://www.weltderwunder.de/geheimsprache-der-pflanzen/
+2 https://www.mein-schoener-garten.de/lifestyle/natur-tiere/die-kommunikation-der-pflanzen-33036
+3 https://www.lernhelfer.de/schuelerlexikon/biologie/artikel/symbiose
+4 https://www.abenteuer-regenwald.de/wissen/regenwald/symbiosen-im-regenwald
+5 https://www.abendblatt.de/ratgeber/wissen/article113821659/Pflanzen-kommunizieren-mit-Insekten-ueber-elektrische-Felder.html
+               
+
 ![image](https://user-images.githubusercontent.com/112691719/197264428-fcd1f3ca-8103-424e-a97f-05a31241db57.jpeg)
 
 ____________

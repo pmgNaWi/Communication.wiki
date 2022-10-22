@@ -83,6 +83,9 @@ Fotos: Rike Beyersdorfer
 ___________
 # Fazit
 
+Nachdem wir uns mit den einzelnen Teilgebieten der Pflanzenkommunikation beschäftigt haben,
+können wir schlussfolgern, dass es tatsächlich eine „Pflanzensprache“ gibt. Nicht nur über die chemischen Botenstoffe in der Rizosphäre, sondern auch über eine gewisse Gestik können Pflanzen untereinander, in ihrem Inneren, als auch mit anderen Lebewesen kommunizieren. Allerdings haben wir festgestellt, dass es sich hierbei um ein relativ neues und noch eher unerforschtes Thema handelt, mit dem sich die Forschung erst seit einigen Jahren intensiver auseinandersetzt. Abgesehen davon wurden Pflanzen immer eher als passive Organismen bezeichnet, aber in ihnen steckt viel mehr Technik und ein wahnsinnig ausgeprägtes System, mit dem sie sich anderen bemerkbar machen kann.
+
 
 
 

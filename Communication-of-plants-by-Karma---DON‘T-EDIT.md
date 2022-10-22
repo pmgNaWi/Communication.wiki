@@ -59,7 +59,7 @@ Es gibt im Pflanzenreich, wie eigentlich überall, natürlich nicht nur Friede,(
 
 - Peter Wohlleben, das geheime Leben der Bäume, S. 66 f
 ____________________________________________________
-## BTW different sorts and environment- Katie
+## Innerhalb einer Pflanze - Katie
 
 Die Pflanze leitet im Inneren Informationen über elektrische, chemische und hydraulische Signale weiter. So besitzt sie drei verschiedene Systeme, die unabhängig voneinander, sowie komplementär funktionieren und für kleine und große Distanzen geeignet sind.
 1.System: Da Pflanzen keine Nerven und somit keine speziellen Gewebe besitzen, die zu Nervenimpulsen führen können, nutzen sie sogenannte Plasmodesmen, kleine Öffnungen in der Zellwand. So können sie über kleine Distanzen elektrische Signale von einer zur nächsten Zelle über diese Plasmabrücken senden. Für größere Distanzen nutzen sie das Gefäßsystem. Anders als wir Menschen, haben Pflanzen kein Herz, sondern ein hydraulisches System, welches ähnlich arbeitet. In einem Kreislaufsystem innerhalb der Pflanze werden mit Hilfe von zwei verschiedenen Gewebearten Flüssigkeiten transportiert. Es gibt die Xyleme, welche für den Transport von Mineralstoffen aus den Wurzeln nach oben in die Pflanze verantwortlich sind und die Phloeme, die den bei der Fotosynthese entstandenen Zucker abwärts in die Früchte und Wurzeln transportieren. Dieser Kreislauf hat eine spezielle Eigenschaft. Das durch die Wurzeln aufgenommene Wasser verdunstet und muss immer wieder neu aus dem Boden entnommen werden. Um dies zu ermöglichen, existieren in der Pflanze zwei verschiedene Funktionen. Der Transpirationssog und die Kapillarität.

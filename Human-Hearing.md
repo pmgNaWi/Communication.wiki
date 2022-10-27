@@ -1,5 +1,6 @@
 # Introduction
 The human ear is indeed one of the most important body senses. It is not only responsible  for hearing tones, sounds and voices, but also controls our sense of balance. The ear is the most important tool of communication, because we do pretty much every social interaction throughout speaking. Also we can hear the sound of voices and therefore can decide on whether the other person is angry, sad, jealous or so on. But how exactly does this system work?(1)
+
 To answer this question I will cover the different parts of our ear and explain what their contribution to hearing is. Also I will quickly cover the frequency on wich we can hear. 
 
 # Main Part

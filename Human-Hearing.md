@@ -42,10 +42,15 @@ As I realized in the time, where I have written and searched for this text, the 
 (3)my.clevelandclinic.org/health/body/24048-ear
 ## Text
 (1) https://www.einfacher-hoeren.de/de/wie-funktioniert-unser-gehoer__35/
+
 (2) https://www.medel.com/de/about-hearing/how-hearing-works
+
 (3) https://www.tinnitracks.com/de/tinnitus/ohrmuschel
+
 (4) https://www.amplifon.com/de/hoerverlust-erkennen/wie-funktioniert-hoeren/mittelohr
+
 (5) https://www.amplifon.com/de/hoerverlust-erkennen/wie-funktioniert-hoeren/innenohr
+
 (6) https://www.hansaton.at/rund-um-das-gehoer/menschliches-hoervermoegen-im-vergleich/
 
 

@@ -29,3 +29,11 @@ This is one of the best illustrations, to actually illustrate the inner ear. At 
 The frequency on wich a human can hear differs a little bit. But generally the lowest point on wich a human can hear lays between 0 and 20 hertz. The highest point differs harder and can reach from 16.0000 hertz to 20.000 hertz. The most comfortable range for our ears are frequencies between 500 and 4000 hertz. In this range lays the human voice and usually music. When we talk about decibel, a normal human can hear down to zero decibel. A normal conversation takes place at about 50 decibel and even 120 decibel is fine. But all above this number can cause serious ear damage.
 # Conclusion
 As I realized in the time, where I have written and searched for this text, the human ear is way more complex as I have thought it would be. Beside the three different  differnt parts wich are responsible for hearing, there are even more parts in them and even more parts in the small parts. This leads to a situation, where it can be really difficult to unterstand the whole topic, if you are not familiar with the subject. I have tried to only focus on the most important parts and to make them as easy to understand as I possibly could, without taking away to much of the content. To sum it up, I think that the initial question from the whole topic could be answered, beside the complexity of our ear. And I hope that you have now a better understanding of your best communication tool. In my opinion it is a miracle, on how complex our whole body is after countless years of evolution. But at the same time it was really exciting to discover all this unknown parts of this organ. Even though our ear is fully researched, who knows on how advanced we can get in this subject in the future to cure, or at least help out people who deal with deafness or with general problems of hearing. 
+
+
+# Sources
+## Pictures:
+(1)https://my.clevelandclinic.org/health/diseases/8381-swimmers-ear-otitis-externa
+(2)https://en.wikipedia.org/wiki/Middle_ear#/media/File:Anatomy_of_the_Human_Ear.svg
+(3)my.clevelandclinic.org/health/body/24048-ear
+## Text

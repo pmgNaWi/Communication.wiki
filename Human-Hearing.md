@@ -40,11 +40,11 @@ As I realized in the time, where I have written and searched for this text, the 
 # Sources
 ## Pictures:
 
-(1) https://my.clevelandclinic.org/health/diseases/8381-swimmers-ear-otitis-externa
+(1.1) https://my.clevelandclinic.org/health/diseases/8381-swimmers-ear-otitis-externa
 
-(2) https://en.wikipedia.org/wiki/Middle_ear#/media/File:Anatomy_of_the_Human_Ear.svg
+(2.2) https://en.wikipedia.org/wiki/Middle_ear#/media/File:Anatomy_of_the_Human_Ear.svg
 
-(3) https://my.clevelandclinic.org/health/body/24048-ear
+(3.3) https://my.clevelandclinic.org/health/body/24048-ear
 
 ## Text
 

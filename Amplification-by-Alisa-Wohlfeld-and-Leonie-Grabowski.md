@@ -90,7 +90,6 @@ In order of that the control grid controls the electricity flow of the tube (4).
 >Ein Röhrenverstärker besteht aus einer Röhre, worin sich ein Vakuum befindet. Dort ist einmal ein Draht (Kathode), ein „Auffangblech“ (Anode) und das Steuergitter aufzufinden. Bei Erhitzung der Röhre werden Elektronen von der Kathode aus abgegeben, die von der Anode angezogen werden, da diese positiv geladen ist. Am Steuergitter ist eine Spannung angelegt. Je negativer diese Spannung des Steuergitters geladen ist, desto weniger Strom fließt in der Röhre. Da sich Teilchen mit derselben Ladung (in den Fall negativ) abstoßen, dadurch haben es die Elektronen, die von der Kathode ausgehen, deutlich schwieriger zur Anode zu gelangen. 
 >
 >Daraus lässt sich schlussfolgern, dass sich durch das Steuergitter der Stromfluss der Röhre kontrollieren lässt.
-The more negatively charged it is, the less electricity flows in the tube. Because particle with the same charge repel each other, and because of that it is difficult for the electrons to arrive the anode. In order of that the control grid controls the electricity flow oft he tube.
 
 # the use of amplification 
 
